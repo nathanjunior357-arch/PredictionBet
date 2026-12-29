@@ -35,9 +35,11 @@ function App() {
   const [comparisonData, setComparisonData] = useState<ComparisonData | null>(null)
   const [showModal, setShowModal] = useState(false)
   const [notification, setNotification] = useState<{show: boolean; message: string; count: number}>({show: false, message: '', count: 0})
+  const [isConnected, setIsConnected] = useState(false)
 
   useEffect(() => {
     socketService.connect()
+    setIsConnected(socketService.isConnected())
 
     const unsub1 = socketService.subscribe('prediction_comparison', (data: ComparisonData) => {
       setComparisonData(data)
@@ -52,18 +54,24 @@ function App() {
       }))
     })
 
-    let timeoutId: ReturnType<typeof setTimeout>
-    if (notification.show) {
-      timeoutId = setTimeout(() => {
-        setNotification({show: false, message: '', count: 0})
-      }, 5000)
-    }
+    const unsubStatus = socketService.subscribe('connection_status', (status: { connected: boolean }) => {
+      setIsConnected(status.connected)
+    })
 
     return () => {
       unsub1()
       unsub2()
-      if (timeoutId) clearTimeout(timeoutId)
+      unsubStatus()
     }
+  }, [])
+
+  useEffect(() => {
+    if (!notification.show) return
+    const timeoutId = setTimeout(() => {
+      setNotification({show: false, message: '', count: 0})
+    }, 5000)
+
+    return () => clearTimeout(timeoutId)
   }, [notification.show])
 
   const navItems = [
@@ -81,9 +89,19 @@ function App() {
         <nav className="bg-gray-800 border-b border-gray-700">
           <div className="max-w-7xl mx-auto px-4">
             <div className="flex items-center justify-between h-16">
-              <div className="flex items-center space-x-2">
+              <div className="flex items-center space-x-3">
                 <Brain className="w-8 h-8 text-blue-500" />
                 <span className="text-xl font-bold">Bet261 Engine</span>
+                <span
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium ${
+                    isConnected
+                      ? 'bg-emerald-900/60 text-emerald-300 border border-emerald-700/60'
+                      : 'bg-gray-700 text-gray-300 border border-gray-600'
+                  }`}
+                >
+                  <span className={`w-2 h-2 rounded-full ${isConnected ? 'bg-emerald-400 animate-pulse' : 'bg-gray-400'}`} />
+                  {isConnected ? 'Live' : 'Offline'}
+                </span>
               </div>
               <div className="flex space-x-1">
                 {navItems.map(({ to, icon: Icon, label }) => (

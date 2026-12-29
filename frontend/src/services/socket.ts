@@ -19,11 +19,11 @@ class SocketService {
     });
 
     this.socket.on('connect', () => {
-      // Connected silently
+      this.notifySubscribers('connection_status', { connected: true });
     });
 
     this.socket.on('disconnect', () => {
-      // Disconnected silently
+      this.notifySubscribers('connection_status', { connected: false });
     });
 
     // Handle generic event broadcasting
@@ -50,6 +50,17 @@ class SocketService {
     return () => {
       this.subscribers.get(event)?.delete(callback);
     };
+  }
+
+  private notifySubscribers(eventName: string, data: unknown) {
+    const eventSubscribers = this.subscribers.get(eventName);
+    if (eventSubscribers) {
+      eventSubscribers.forEach(callback => callback(data));
+    }
+  }
+
+  isConnected(): boolean {
+    return Boolean(this.socket?.connected);
   }
 
   disconnect() {
