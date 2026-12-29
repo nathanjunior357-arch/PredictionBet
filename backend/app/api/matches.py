@@ -153,3 +153,8 @@ async def get_matchday_matches(
     matches = query.order_by(Match.line_position).all()
 
     return {"matches": matches, "total": len(matches)}
+
+
+def format_match_label(home_team: str, away_team: str, matchday: int) -> str:
+    """Format a readable match label for API logs and summaries."""
+    return f"J{matchday}: {home_team} vs {away_team}"
