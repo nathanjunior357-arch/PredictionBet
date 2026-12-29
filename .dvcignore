@@ -1,0 +1,5 @@
+# Patterns to ignore for DVC
+logs/
+*.log
+__pycache__/
+frontend/node_modules/

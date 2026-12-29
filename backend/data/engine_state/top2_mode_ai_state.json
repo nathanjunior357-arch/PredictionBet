@@ -1,0 +1,2206 @@
+{
+  "experiences": [
+    {
+      "matchday": 24,
+      "context": [
+        0.631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -430,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:19.898684"
+    },
+    {
+      "matchday": 25,
+      "context": [
+        0.6578947368421053,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:19.949810"
+    },
+    {
+      "matchday": 25,
+      "context": [
+        0.6578947368421053,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:19.949830"
+    },
+    {
+      "matchday": 25,
+      "context": [
+        0.6578947368421053,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:19.949839"
+    },
+    {
+      "matchday": 26,
+      "context": [
+        0.6842105263157895,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 930,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:19.995920"
+    },
+    {
+      "matchday": 26,
+      "context": [
+        0.6842105263157895,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:19.995936"
+    },
+    {
+      "matchday": 26,
+      "context": [
+        0.6842105263157895,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:19.995944"
+    },
+    {
+      "matchday": 27,
+      "context": [
+        0.7105263157894737,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -590,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.052368"
+    },
+    {
+      "matchday": 27,
+      "context": [
+        0.7105263157894737,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.052392"
+    },
+    {
+      "matchday": 27,
+      "context": [
+        0.7105263157894737,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.052403"
+    },
+    {
+      "matchday": 28,
+      "context": [
+        0.7368421052631579,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 860,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:20.168160"
+    },
+    {
+      "matchday": 28,
+      "context": [
+        0.7368421052631579,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.168185"
+    },
+    {
+      "matchday": 28,
+      "context": [
+        0.7368421052631579,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.168199"
+    },
+    {
+      "matchday": 29,
+      "context": [
+        0.7631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -700,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.227439"
+    },
+    {
+      "matchday": 29,
+      "context": [
+        0.7631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.227459"
+    },
+    {
+      "matchday": 29,
+      "context": [
+        0.7631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.227468"
+    },
+    {
+      "matchday": 30,
+      "context": [
+        0.7894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.281929"
+    },
+    {
+      "matchday": 30,
+      "context": [
+        0.7894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 1310,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:20.281953"
+    },
+    {
+      "matchday": 30,
+      "context": [
+        0.7894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 1310,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:20.281964"
+    },
+    {
+      "matchday": 31,
+      "context": [
+        0.8157894736842105,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -760,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.329384"
+    },
+    {
+      "matchday": 31,
+      "context": [
+        0.8157894736842105,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -670,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.329399"
+    },
+    {
+      "matchday": 31,
+      "context": [
+        0.8157894736842105,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -670,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.329405"
+    },
+    {
+      "matchday": 32,
+      "context": [
+        0.8421052631578947,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 1320,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:20.378973"
+    },
+    {
+      "matchday": 32,
+      "context": [
+        0.8421052631578947,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.378998"
+    },
+    {
+      "matchday": 32,
+      "context": [
+        0.8421052631578947,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.379015"
+    },
+    {
+      "matchday": 33,
+      "context": [
+        0.868421052631579,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 1500,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:20.421488"
+    },
+    {
+      "matchday": 33,
+      "context": [
+        0.868421052631579,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.421503"
+    },
+    {
+      "matchday": 33,
+      "context": [
+        0.868421052631579,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.421511"
+    },
+    {
+      "matchday": 34,
+      "context": [
+        0.8947368421052632,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 1640,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:20.478816"
+    },
+    {
+      "matchday": 34,
+      "context": [
+        0.8947368421052632,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.478831"
+    },
+    {
+      "matchday": 34,
+      "context": [
+        0.8947368421052632,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.478837"
+    },
+    {
+      "matchday": 35,
+      "context": [
+        0.9210526315789473,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -450,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.529019"
+    },
+    {
+      "matchday": 35,
+      "context": [
+        0.9210526315789473,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": 140,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.529036"
+    },
+    {
+      "matchday": 35,
+      "context": [
+        0.9210526315789473,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": 140,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.529045"
+    },
+    {
+      "matchday": 1,
+      "context": [
+        0.02631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -640,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.602272"
+    },
+    {
+      "matchday": 1,
+      "context": [
+        0.02631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.602298"
+    },
+    {
+      "matchday": 1,
+      "context": [
+        0.02631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.602315"
+    },
+    {
+      "matchday": 2,
+      "context": [
+        0.05263157894736842,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -700,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.681508"
+    },
+    {
+      "matchday": 2,
+      "context": [
+        0.05263157894736842,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.681532"
+    },
+    {
+      "matchday": 2,
+      "context": [
+        0.05263157894736842,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.681546"
+    },
+    {
+      "matchday": 3,
+      "context": [
+        0.07894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 1220,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:20.766934"
+    },
+    {
+      "matchday": 3,
+      "context": [
+        0.07894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.766960"
+    },
+    {
+      "matchday": 3,
+      "context": [
+        0.07894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.766975"
+    },
+    {
+      "matchday": 4,
+      "context": [
+        0.10526315789473684,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 480,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:20.891166"
+    },
+    {
+      "matchday": 4,
+      "context": [
+        0.10526315789473684,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.891193"
+    },
+    {
+      "matchday": 4,
+      "context": [
+        0.10526315789473684,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:20.891205"
+    },
+    {
+      "matchday": 5,
+      "context": [
+        0.13157894736842105,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -660,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.946278"
+    },
+    {
+      "matchday": 5,
+      "context": [
+        0.13157894736842105,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -650,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.946297"
+    },
+    {
+      "matchday": 5,
+      "context": [
+        0.13157894736842105,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -650,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:20.946306"
+    },
+    {
+      "matchday": 6,
+      "context": [
+        0.15789473684210525,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 560,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:21.004516"
+    },
+    {
+      "matchday": 6,
+      "context": [
+        0.15789473684210525,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.004541"
+    },
+    {
+      "matchday": 6,
+      "context": [
+        0.15789473684210525,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.004552"
+    },
+    {
+      "matchday": 7,
+      "context": [
+        0.18421052631578946,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 1600,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:21.068409"
+    },
+    {
+      "matchday": 7,
+      "context": [
+        0.18421052631578946,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.068431"
+    },
+    {
+      "matchday": 7,
+      "context": [
+        0.18421052631578946,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.068443"
+    },
+    {
+      "matchday": 8,
+      "context": [
+        0.21052631578947367,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 790,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:21.120408"
+    },
+    {
+      "matchday": 8,
+      "context": [
+        0.21052631578947367,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.120422"
+    },
+    {
+      "matchday": 8,
+      "context": [
+        0.21052631578947367,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.120427"
+    },
+    {
+      "matchday": 9,
+      "context": [
+        0.23684210526315788,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 1830,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:21.181402"
+    },
+    {
+      "matchday": 9,
+      "context": [
+        0.23684210526315788,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.181420"
+    },
+    {
+      "matchday": 9,
+      "context": [
+        0.23684210526315788,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.181429"
+    },
+    {
+      "matchday": 10,
+      "context": [
+        0.2631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -760,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:21.244143"
+    },
+    {
+      "matchday": 10,
+      "context": [
+        0.2631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.244168"
+    },
+    {
+      "matchday": 10,
+      "context": [
+        0.2631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.244181"
+    },
+    {
+      "matchday": 11,
+      "context": [
+        0.2894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 1040,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:21.336188"
+    },
+    {
+      "matchday": 11,
+      "context": [
+        0.2894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.336208"
+    },
+    {
+      "matchday": 11,
+      "context": [
+        0.2894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.336219"
+    },
+    {
+      "matchday": 25,
+      "context": [
+        0.6578947368421053,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.499428"
+    },
+    {
+      "matchday": 25,
+      "context": [
+        0.6578947368421053,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -250,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:21.499452"
+    },
+    {
+      "matchday": 25,
+      "context": [
+        0.6578947368421053,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -250,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:21.499465"
+    },
+    {
+      "matchday": 28,
+      "context": [
+        0.7368421052631579,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -700,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:21.560904"
+    },
+    {
+      "matchday": 28,
+      "context": [
+        0.7368421052631579,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.560920"
+    },
+    {
+      "matchday": 28,
+      "context": [
+        0.7368421052631579,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.560929"
+    },
+    {
+      "matchday": 29,
+      "context": [
+        0.7631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -200,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:21.619061"
+    },
+    {
+      "matchday": 29,
+      "context": [
+        0.7631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.619084"
+    },
+    {
+      "matchday": 29,
+      "context": [
+        0.7631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.619098"
+    },
+    {
+      "matchday": 30,
+      "context": [
+        0.7894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 700,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:21.688489"
+    },
+    {
+      "matchday": 30,
+      "context": [
+        0.7894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.688510"
+    },
+    {
+      "matchday": 30,
+      "context": [
+        0.7894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.688521"
+    },
+    {
+      "matchday": 37,
+      "context": [
+        0.9736842105263158,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 860,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:21.813826"
+    },
+    {
+      "matchday": 37,
+      "context": [
+        0.9736842105263158,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.813846"
+    },
+    {
+      "matchday": 37,
+      "context": [
+        0.9736842105263158,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.813857"
+    },
+    {
+      "matchday": 1,
+      "context": [
+        0.02631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -710,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:21.876032"
+    },
+    {
+      "matchday": 1,
+      "context": [
+        0.02631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -300,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:21.876057"
+    },
+    {
+      "matchday": 1,
+      "context": [
+        0.02631578947368421,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -300,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:21.876071"
+    },
+    {
+      "matchday": 2,
+      "context": [
+        0.05263157894736842,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 990,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:21.933653"
+    },
+    {
+      "matchday": 2,
+      "context": [
+        0.05263157894736842,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.933687"
+    },
+    {
+      "matchday": 2,
+      "context": [
+        0.05263157894736842,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:21.933701"
+    },
+    {
+      "matchday": 3,
+      "context": [
+        0.07894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 910,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:22.025764"
+    },
+    {
+      "matchday": 3,
+      "context": [
+        0.07894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:22.025778"
+    },
+    {
+      "matchday": 3,
+      "context": [
+        0.07894736842105263,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:22.025785"
+    },
+    {
+      "matchday": 4,
+      "context": [
+        0.10526315789473684,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 1,
+        "total": 2,
+        "profit": -310,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 acceptable: 1/2",
+      "timestamp": "2026-05-09T09:00:22.079660"
+    },
+    {
+      "matchday": 4,
+      "context": [
+        0.10526315789473684,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:22.079676"
+    },
+    {
+      "matchday": 4,
+      "context": [
+        0.10526315789473684,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:22.079685"
+    },
+    {
+      "matchday": 5,
+      "context": [
+        0.13157894736842105,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 670,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:22.135430"
+    },
+    {
+      "matchday": 5,
+      "context": [
+        0.13157894736842105,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:22.135444"
+    },
+    {
+      "matchday": 5,
+      "context": [
+        0.13157894736842105,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:22.135450"
+    },
+    {
+      "matchday": 6,
+      "context": [
+        0.15789473684210525,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "NORMAL",
+      "result": {
+        "success": true,
+        "hits": 2,
+        "total": 2,
+        "profit": 660,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode NORMAL aurait \u00e9t\u00e9 excellent: 2/2",
+      "timestamp": "2026-05-09T09:00:22.191396"
+    },
+    {
+      "matchday": 6,
+      "context": [
+        0.15789473684210525,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "INVERTED",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode INVERTED aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:22.191410"
+    },
+    {
+      "matchday": 6,
+      "context": [
+        0.15789473684210525,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mode": "HYBRID",
+      "result": {
+        "success": false,
+        "hits": 0,
+        "total": 2,
+        "profit": -2000,
+        "simulated": true
+      },
+      "lesson": "[SIM] Mode HYBRID aurait \u00e9chou\u00e9: 0/2",
+      "timestamp": "2026-05-09T09:00:22.191416"
+    }
+  ],
+  "decision_history": [],
+  "last_updated": "2026-05-09T09:00:22.191821"
+}

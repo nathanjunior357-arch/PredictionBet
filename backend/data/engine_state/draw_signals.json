@@ -1,0 +1,12 @@
+{
+  "draw_signal_strength": 0.406,
+  "draw_factors": {
+    "recent_draw_rate_10": 0.2,
+    "recent_draws_count": 2,
+    "draw_odds_value": 0.019999999999999962,
+    "alternating_pattern": false,
+    "compression_detected": false,
+    "low_score_indicators": 0
+  },
+  "draw_recommendation": "MEDIUM"
+}

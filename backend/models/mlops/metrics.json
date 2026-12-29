@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.95,
+  "f1_weighted": 0.9485893416927901,
+  "train_rows": 240.0,
+  "test_rows": 60.0
+}

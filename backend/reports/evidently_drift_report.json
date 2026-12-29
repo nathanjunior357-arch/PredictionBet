@@ -1,0 +1,9 @@
+{
+  "status": "completed",
+  "engine": "statistical_fallback",
+  "dataset_drift": false,
+  "share_of_drifted_columns": 0.0,
+  "number_of_columns": 3,
+  "drifted_columns": [],
+  "timestamp": "2026-12-28T18:02:03.821205+00:00"
+}

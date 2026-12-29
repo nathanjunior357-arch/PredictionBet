@@ -1,0 +1,73 @@
+{
+  "season_performance": [
+    {
+      "season_number": 89,
+      "total_bets": 15,
+      "losing_bets": 4,
+      "winning_bets": 11,
+      "total_profit_loss": 9690.0,
+      "total_losses": -4000.0,
+      "total_wins": 13690.0,
+      "total_staked": 15000.0,
+      "avg_profit_loss": 646.0,
+      "win_rate": 73.33333333333333,
+      "roi": 0.646
+    }
+  ],
+  "matchday_performance": [
+    {
+      "matchday": 1,
+      "total_bets": 8,
+      "losing_bets": 4,
+      "winning_bets": 4,
+      "total_profit_loss": 3749.999999999999,
+      "total_staked": 8000.0,
+      "avg_profit_loss": 468.7499999999999,
+      "win_rate": 50.0,
+      "roi": 0.4687499999999999
+    },
+    {
+      "matchday": 2,
+      "total_bets": 7,
+      "losing_bets": 0,
+      "winning_bets": 7,
+      "total_profit_loss": 5940.0,
+      "total_staked": 7000.0,
+      "avg_profit_loss": 848.5714285714286,
+      "win_rate": 100.0,
+      "roi": 0.8485714285714285
+    }
+  ],
+  "losing_patterns": [],
+  "profitable_high_odds": [
+    {
+      "odds": 2.74,
+      "bet_outcome": "V",
+      "total_bets": 2,
+      "losing_bets": 1,
+      "winning_bets": 1,
+      "total_profit_loss": 740.0000000000002,
+      "total_staked": 2000.0,
+      "avg_profit_loss": 370.0000000000001,
+      "win_rate": 50.0,
+      "roi": 0.3700000000000001
+    }
+  ],
+  "detailed_odds_analysis": [
+    {
+      "odds": 2.74,
+      "total_bets": 2,
+      "losing_bets": 1,
+      "winning_bets": 1,
+      "total_profit_loss": 740.0000000000002,
+      "total_losses": -1000.0,
+      "total_wins": 1740.0000000000002,
+      "total_staked": 2000.0,
+      "avg_profit_loss": 370.0000000000001,
+      "win_rate": 50.0,
+      "roi": 0.3700000000000001,
+      "bet_outcome": "V"
+    }
+  ],
+  "analysis_date": "2026-04-18T10:25:51.958991"
+}

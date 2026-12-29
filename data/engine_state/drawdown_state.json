@@ -1,0 +1,288 @@
+{
+  "initial_bankroll": 100000,
+  "peak_bankroll": 100000,
+  "current_bankroll": 92320.0,
+  "current_drawdown": 0.0768,
+  "max_drawdown": 0.0768,
+  "drawdown_level": "WARNING",
+  "consecutive_losses": 6,
+  "consecutive_wins": 0,
+  "pause_remaining": 3,
+  "is_stopped": false,
+  "bet_history": [
+    {
+      "won": false,
+      "stake": 1000.0,
+      "profit_loss": -1000.0,
+      "odds": 13.08,
+      "matchday": 1,
+      "consecutive_losses": 1,
+      "consecutive_wins": 0,
+      "bankroll_after": 99000.0,
+      "timestamp": "2026-04-17T09:25:22.878562"
+    },
+    {
+      "won": false,
+      "stake": 1000.0,
+      "profit_loss": -1000.0,
+      "odds": 3.27,
+      "matchday": 1,
+      "consecutive_losses": 2,
+      "consecutive_wins": 0,
+      "bankroll_after": 98000.0,
+      "timestamp": "2026-04-17T09:25:22.879448"
+    },
+    {
+      "won": false,
+      "stake": 1000.0,
+      "profit_loss": -1000.0,
+      "odds": 3.1,
+      "matchday": 2,
+      "consecutive_losses": 3,
+      "consecutive_wins": 0,
+      "bankroll_after": 97000.0,
+      "timestamp": "2026-04-17T09:25:23.003099"
+    },
+    {
+      "won": true,
+      "stake": 1000.0,
+      "profit_loss": 1740.0,
+      "odds": 2.74,
+      "matchday": 2,
+      "consecutive_losses": 0,
+      "consecutive_wins": 1,
+      "bankroll_after": 98740.0,
+      "timestamp": "2026-04-17T09:25:23.003889"
+    },
+    {
+      "won": false,
+      "stake": 1000.0,
+      "profit_loss": -1000.0,
+      "odds": 4.34,
+      "matchday": 3,
+      "consecutive_losses": 1,
+      "consecutive_wins": 0,
+      "bankroll_after": 97740.0,
+      "timestamp": "2026-04-17T09:25:23.119541"
+    },
+    {
+      "won": false,
+      "stake": 1000.0,
+      "profit_loss": -1000.0,
+      "odds": 5.08,
+      "matchday": 3,
+      "consecutive_losses": 2,
+      "consecutive_wins": 0,
+      "bankroll_after": 96740.0,
+      "timestamp": "2026-04-17T09:25:23.120921"
+    },
+    {
+      "won": true,
+      "stake": 1000.0,
+      "profit_loss": 1440.0,
+      "odds": 2.44,
+      "matchday": 4,
+      "consecutive_losses": 0,
+      "consecutive_wins": 1,
+      "bankroll_after": 98180.0,
+      "timestamp": "2026-04-17T09:25:23.249666"
+    },
+    {
+      "won": false,
+      "stake": 1000.0,
+      "profit_loss": -1000.0,
+      "odds": 2.15,
+      "matchday": 4,
+      "consecutive_losses": 1,
+      "consecutive_wins": 0,
+      "bankroll_after": 97180.0,
+      "timestamp": "2026-04-17T09:25:23.250787"
+    },
+    {
+      "won": false,
+      "stake": 1000.0,
+      "profit_loss": -1000.0,
+      "odds": 5.55,
+      "matchday": 5,
+      "consecutive_losses": 2,
+      "consecutive_wins": 0,
+      "bankroll_after": 96180.0,
+      "timestamp": "2026-04-17T09:25:23.372707"
+    },
+    {
+      "won": true,
+      "stake": 1000.0,
+      "profit_loss": 1540.0,
+      "odds": 2.54,
+      "matchday": 5,
+      "consecutive_losses": 0,
+      "consecutive_wins": 1,
+      "bankroll_after": 97720.0,
+      "timestamp": "2026-04-17T09:25:23.374222"
+    },
+    {
+      "won": false,
+      "stake": 1000.0,
+      "profit_loss": -1000.0,
+      "odds": 2.08,
+      "matchday": 6,
+      "consecutive_losses": 1,
+      "consecutive_wins": 0,
+      "bankroll_after": 96720.0,
+      "timestamp": "2026-04-17T09:25:23.508185"
+    },
+    {
+      "won": false,
+      "stake": 1000.0,
+      "profit_loss": -1000.0,
+      "odds": 4.86,
+      "matchday": 6,
+      "consecutive_losses": 2,
+      "consecutive_wins": 0,
+      "bankroll_after": 95720.0,
+      "timestamp": "2026-04-17T09:25:23.509420"
+    },
+    {
+      "won": false,
+      "stake": 1000.0,
+      "profit_loss": -1000.0,
+      "odds": 2.62,
+      "matchday": 7,
+      "consecutive_losses": 3,
+      "consecutive_wins": 0,
+      "bankroll_after": 94720.0,
+      "timestamp": "2026-04-17T09:25:23.628670"
+    },
+    {
+      "won": false,
+      "stake": 800.0,
+      "profit_loss": -800.0,
+      "odds": 3.04,
+      "matchday": 7,
+      "consecutive_losses": 4,
+      "consecutive_wins": 0,
+      "bankroll_after": 93920.0,
+      "timestamp": "2026-04-17T09:25:23.629914"
+    },
+    {
+      "won": false,
+      "stake": 800.0,
+      "profit_loss": -800.0,
+      "odds": 2.09,
+      "matchday": 8,
+      "consecutive_losses": 5,
+      "consecutive_wins": 0,
+      "bankroll_after": 93120.0,
+      "timestamp": "2026-04-17T09:25:23.753479"
+    },
+    {
+      "won": false,
+      "stake": 800.0,
+      "profit_loss": -800.0,
+      "odds": 2.57,
+      "matchday": 8,
+      "consecutive_losses": 6,
+      "consecutive_wins": 0,
+      "bankroll_after": 92320.0,
+      "timestamp": "2026-04-17T09:25:23.755401"
+    }
+  ],
+  "drawdown_history": [
+    {
+      "bankroll": 99000.0,
+      "drawdown": 0.01,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:22.878580"
+    },
+    {
+      "bankroll": 98000.0,
+      "drawdown": 0.02,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:22.879477"
+    },
+    {
+      "bankroll": 97000.0,
+      "drawdown": 0.03,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:23.003114"
+    },
+    {
+      "bankroll": 98740.0,
+      "drawdown": 0.0126,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:23.003902"
+    },
+    {
+      "bankroll": 97740.0,
+      "drawdown": 0.0226,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:23.119563"
+    },
+    {
+      "bankroll": 96740.0,
+      "drawdown": 0.0326,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:23.120939"
+    },
+    {
+      "bankroll": 98180.0,
+      "drawdown": 0.0182,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:23.249683"
+    },
+    {
+      "bankroll": 97180.0,
+      "drawdown": 0.0282,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:23.250801"
+    },
+    {
+      "bankroll": 96180.0,
+      "drawdown": 0.0382,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:23.372727"
+    },
+    {
+      "bankroll": 97720.0,
+      "drawdown": 0.0228,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:23.374247"
+    },
+    {
+      "bankroll": 96720.0,
+      "drawdown": 0.0328,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:23.508304"
+    },
+    {
+      "bankroll": 95720.0,
+      "drawdown": 0.0428,
+      "level": "NORMAL",
+      "timestamp": "2026-04-17T09:25:23.509446"
+    },
+    {
+      "bankroll": 94720.0,
+      "drawdown": 0.0528,
+      "level": "WARNING",
+      "timestamp": "2026-04-17T09:25:23.628770"
+    },
+    {
+      "bankroll": 93920.0,
+      "drawdown": 0.0608,
+      "level": "WARNING",
+      "timestamp": "2026-04-17T09:25:23.629938"
+    },
+    {
+      "bankroll": 93120.0,
+      "drawdown": 0.0688,
+      "level": "WARNING",
+      "timestamp": "2026-04-17T09:25:23.753577"
+    },
+    {
+      "bankroll": 92320.0,
+      "drawdown": 0.0768,
+      "level": "WARNING",
+      "timestamp": "2026-04-17T09:25:23.755640"
+    }
+  ]
+}

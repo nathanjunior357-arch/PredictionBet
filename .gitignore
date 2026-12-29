@@ -1,0 +1,10 @@
+logs/
+*.log
+__pycache__/
+*.pyc
+*.db-shm
+*.db-wal
+node_modules/
+.env
+backend/.env
+frontend/dist/

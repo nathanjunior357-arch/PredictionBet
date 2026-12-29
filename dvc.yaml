@@ -1,0 +1,15 @@
+stages:
+  train_and_monitor:
+    cmd: python backend/scripts/train_mlops.py
+    deps:
+      - backend/scripts/train_mlops.py
+      - backend/app/mlops/mlflow_tracker.py
+      - backend/app/mlops/monitoring.py
+    outs:
+      - backend/models/mlops/model.pkl
+    metrics:
+      - backend/models/mlops/metrics.json:
+          cache: false
+    plots:
+      - backend/reports/evidently_drift_report.json:
+          cache: false

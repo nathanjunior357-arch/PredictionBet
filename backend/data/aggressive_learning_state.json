@@ -1,0 +1,11 @@
+{
+  "outcome_weights": {"V": 1.0, "N": 1.0, "D": 1.0},
+  "context_corrections": {
+    "outcome_multipliers": {"V": 1.0, "N": 1.0, "D": 1.0},
+    "confidence_adjustments": {},
+    "odds_range_adjustments": {},
+    "model_weight_adjustments": {}
+  },
+  "model_weights": {"engine": 0.15, "ml": 0.35, "odds": 0.40, "h2h": 0.10},
+  "last_updated": "2026-04-07T11:44:00 — RESET to remove V-bias"
+}

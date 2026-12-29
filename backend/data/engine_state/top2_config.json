@@ -1,0 +1,14 @@
+{
+  "min_odds": 2.0,
+  "current_threshold": 0.6,
+  "weights": {
+    "confidence": 0.2912621359223301,
+    "model_agreement": 0.2718446601941748,
+    "value": 0.14563106796116504,
+    "upset_penalty": 0.14563106796116504,
+    "historical_accuracy": 0.14563106796116504
+  },
+  "last_updated": "2026-04-18T11:46:15.666811",
+  "total_errors_learned": 3117,
+  "total_matchdays_analyzed": 2606
+}

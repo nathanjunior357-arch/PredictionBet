@@ -1,0 +1,384 @@
+{
+  "pattern_stats": {
+    "medium_high|medium_low|medium_high|medium|D_favorite": {
+      "total": 6,
+      "correct": 2,
+      "errors": 4,
+      "profit": -350.0,
+      "last_updated": "2026-04-23T05:07:39.622891",
+      "penalty": -0.2,
+      "confidence": 0.3
+    },
+    "simple_3.0-4.0|2.0-2.5": {
+      "total": 15,
+      "correct": 4,
+      "errors": 11,
+      "profit": -3700.0,
+      "last_updated": null,
+      "penalty": -0.3,
+      "confidence": 0.75
+    },
+    "medium|medium_high|medium|very_small|V_favorite": {
+      "total": 2,
+      "correct": 0,
+      "errors": 2,
+      "profit": -2000,
+      "last_updated": "2026-04-23T05:07:39.608593",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "simple_2.5-3.0|3.0-4.0": {
+      "total": 6,
+      "correct": 3,
+      "errors": 3,
+      "profit": 2640.0,
+      "last_updated": null,
+      "penalty": -0.1,
+      "confidence": 0.3
+    },
+    "medium|medium|medium_high|very_small|V_favorite": {
+      "total": 5,
+      "correct": 2,
+      "errors": 3,
+      "profit": 780.0000000000002,
+      "last_updated": "2026-04-23T05:07:39.656829",
+      "penalty": -0.2,
+      "confidence": 0.25
+    },
+    "simple_2.5-3.0|2.5-3.0": {
+      "total": 7,
+      "correct": 3,
+      "errors": 4,
+      "profit": 1570.0000000000002,
+      "last_updated": null,
+      "penalty": -0.2,
+      "confidence": 0.35
+    },
+    "very_low|very_high|high|very_large|V_favorite": {
+      "total": 6,
+      "correct": 3,
+      "errors": 3,
+      "profit": -1670.0,
+      "last_updated": "2026-04-23T05:07:39.637268",
+      "penalty": -0.1,
+      "confidence": 0.3
+    },
+    "simple_<2.0|>6.0": {
+      "total": 19,
+      "correct": 13,
+      "errors": 6,
+      "profit": -1690.0,
+      "last_updated": null,
+      "penalty": -0.05,
+      "confidence": 0.95
+    },
+    "medium_low|medium|medium_high|very_small|V_favorite": {
+      "total": 4,
+      "correct": 2,
+      "errors": 2,
+      "profit": 830.0000000000002,
+      "last_updated": "2026-04-23T05:07:39.638966",
+      "penalty": -0.1,
+      "confidence": 0.2
+    },
+    "simple_2.0-2.5|2.5-3.0": {
+      "total": 5,
+      "correct": 2,
+      "errors": 3,
+      "profit": -169.99999999999977,
+      "last_updated": null,
+      "penalty": -0.2,
+      "confidence": 0.25
+    },
+    "very_low|extreme|very_high|very_large|V_favorite": {
+      "total": 3,
+      "correct": 2,
+      "errors": 1,
+      "profit": -630.0,
+      "last_updated": "2026-04-23T05:07:39.577910",
+      "penalty": -0.05,
+      "confidence": 0.15
+    },
+    "medium_low|medium_high|medium_high|medium|V_favorite": {
+      "total": 8,
+      "correct": 4,
+      "errors": 4,
+      "profit": 2570.0,
+      "last_updated": "2026-04-23T05:07:39.640475",
+      "penalty": -0.1,
+      "confidence": 0.4
+    },
+    "simple_2.0-2.5|3.0-4.0": {
+      "total": 21,
+      "correct": 12,
+      "errors": 9,
+      "profit": 8770.0,
+      "last_updated": null,
+      "penalty": -0.1,
+      "confidence": 1.0
+    },
+    "medium_low|medium_high|medium|medium|V_favorite": {
+      "total": 8,
+      "correct": 5,
+      "errors": 3,
+      "profit": 3650.0,
+      "last_updated": "2026-04-23T05:07:39.624488",
+      "penalty": -0.05,
+      "confidence": 0.4
+    },
+    "medium_high|medium_low|medium|small|D_favorite": {
+      "total": 1,
+      "correct": 0,
+      "errors": 1,
+      "profit": -1000,
+      "last_updated": "2026-04-23T05:07:39.505678",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "medium|medium_low|medium_high|very_small|D_favorite": {
+      "total": 1,
+      "correct": 0,
+      "errors": 1,
+      "profit": -1000,
+      "last_updated": "2026-04-23T05:07:39.508266",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "simple_2.5-3.0|2.0-2.5": {
+      "total": 2,
+      "correct": 0,
+      "errors": 2,
+      "profit": -2000,
+      "last_updated": null,
+      "penalty": 0,
+      "confidence": 0
+    },
+    "medium|medium_low|medium_high|small|D_favorite": {
+      "total": 1,
+      "correct": 0,
+      "errors": 1,
+      "profit": -1000,
+      "last_updated": "2026-04-23T05:07:39.510685",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "medium_high|medium_low|medium_high|small|D_favorite": {
+      "total": 3,
+      "correct": 1,
+      "errors": 2,
+      "profit": 190.0,
+      "last_updated": "2026-04-23T05:07:39.651416",
+      "penalty": -0.2,
+      "confidence": 0.15
+    },
+    "very_low|extreme|high|very_large|V_favorite": {
+      "total": 8,
+      "correct": 7,
+      "errors": 1,
+      "profit": 1040.0,
+      "last_updated": "2026-04-23T05:07:39.662887",
+      "penalty": 0.05,
+      "confidence": 0.4
+    },
+    "high|low|medium_high|large|D_favorite": {
+      "total": 5,
+      "correct": 1,
+      "errors": 4,
+      "profit": -3140.0,
+      "last_updated": "2026-04-23T05:07:39.647724",
+      "penalty": -0.3,
+      "confidence": 0.25
+    },
+    "simple_4.0-6.0|<2.0": {
+      "total": 5,
+      "correct": 1,
+      "errors": 4,
+      "profit": -3140.0,
+      "last_updated": null,
+      "penalty": -0.3,
+      "confidence": 0.25
+    },
+    "medium_low|high|medium|medium|V_favorite": {
+      "total": 4,
+      "correct": 2,
+      "errors": 2,
+      "profit": 2269.9999999999995,
+      "last_updated": "2026-04-23T05:07:39.635376",
+      "penalty": -0.1,
+      "confidence": 0.2
+    },
+    "simple_2.0-2.5|4.0-6.0": {
+      "total": 10,
+      "correct": 6,
+      "errors": 4,
+      "profit": 4480.0,
+      "last_updated": null,
+      "penalty": -0.05,
+      "confidence": 0.5
+    },
+    "low|high|medium_high|large|V_favorite": {
+      "total": 6,
+      "correct": 3,
+      "errors": 3,
+      "profit": -600.0,
+      "last_updated": "2026-04-23T05:07:39.661813",
+      "penalty": -0.1,
+      "confidence": 0.3
+    },
+    "simple_<2.0|4.0-6.0": {
+      "total": 8,
+      "correct": 4,
+      "errors": 4,
+      "profit": -1030.0,
+      "last_updated": null,
+      "penalty": -0.1,
+      "confidence": 0.4
+    },
+    "medium|medium_high|medium_low|medium|V_favorite": {
+      "total": 1,
+      "correct": 0,
+      "errors": 1,
+      "profit": -1000,
+      "last_updated": "2026-04-23T05:07:39.524865",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "medium_low|medium_high|medium_high|small|V_favorite": {
+      "total": 4,
+      "correct": 2,
+      "errors": 2,
+      "profit": 560.0,
+      "last_updated": "2026-04-23T05:07:39.604248",
+      "penalty": -0.1,
+      "confidence": 0.2
+    },
+    "medium_high|medium|medium|medium|D_favorite": {
+      "total": 1,
+      "correct": 0,
+      "errors": 1,
+      "profit": -1000,
+      "last_updated": "2026-04-23T05:07:39.534175",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "simple_3.0-4.0|2.5-3.0": {
+      "total": 3,
+      "correct": 0,
+      "errors": 3,
+      "profit": -3000,
+      "last_updated": null,
+      "penalty": -0.3,
+      "confidence": 0.15
+    },
+    "medium_high|medium_low|medium|medium|D_favorite": {
+      "total": 5,
+      "correct": 1,
+      "errors": 4,
+      "profit": -2540.0,
+      "last_updated": "2026-04-23T05:07:39.663851",
+      "penalty": -0.3,
+      "confidence": 0.25
+    },
+    "medium_low|high|medium|large|V_favorite": {
+      "total": 6,
+      "correct": 4,
+      "errors": 2,
+      "profit": 2210.0,
+      "last_updated": "2026-04-23T05:07:39.658519",
+      "penalty": -0.05,
+      "confidence": 0.3
+    },
+    "medium_high|medium|medium|very_small|D_favorite": {
+      "total": 1,
+      "correct": 0,
+      "errors": 1,
+      "profit": -1000,
+      "last_updated": "2026-04-23T05:07:39.548023",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "low|very_high|medium_high|very_large|V_favorite": {
+      "total": 2,
+      "correct": 1,
+      "errors": 1,
+      "profit": -429.9999999999999,
+      "last_updated": "2026-04-23T05:07:39.654144",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "medium_low|medium|medium_high|small|V_favorite": {
+      "total": 1,
+      "correct": 0,
+      "errors": 1,
+      "profit": -1000,
+      "last_updated": "2026-04-23T05:07:39.557462",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "medium|medium|medium|very_small|D_favorite": {
+      "total": 2,
+      "correct": 1,
+      "errors": 1,
+      "profit": 790.0,
+      "last_updated": "2026-04-23T05:07:39.648955",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "medium_high|medium|medium|small|D_favorite": {
+      "total": 1,
+      "correct": 0,
+      "errors": 1,
+      "profit": -1000,
+      "last_updated": "2026-04-23T05:07:39.562836",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "low|high|high|large|V_favorite": {
+      "total": 2,
+      "correct": 1,
+      "errors": 1,
+      "profit": -429.9999999999999,
+      "last_updated": "2026-04-23T05:07:39.660443",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "medium|medium_high|medium|small|V_favorite": {
+      "total": 3,
+      "correct": 3,
+      "errors": 0,
+      "profit": 5640.0,
+      "last_updated": "2026-04-23T05:07:39.629304",
+      "penalty": 0.05,
+      "confidence": 0.15
+    },
+    "high|medium_low|medium_high|large|D_favorite": {
+      "total": 1,
+      "correct": 1,
+      "errors": 0,
+      "profit": 3059.9999999999995,
+      "last_updated": "2026-04-23T05:07:39.610523",
+      "penalty": 0,
+      "confidence": 0
+    },
+    "simple_4.0-6.0|2.0-2.5": {
+      "total": 1,
+      "correct": 1,
+      "errors": 0,
+      "profit": 3059.9999999999995,
+      "last_updated": null,
+      "penalty": 0,
+      "confidence": 0
+    },
+    "medium_low|medium_high|medium|small|V_favorite": {
+      "total": 1,
+      "correct": 1,
+      "errors": 0,
+      "profit": 1990.0000000000002,
+      "last_updated": "2026-04-23T05:07:39.655429",
+      "penalty": 0,
+      "confidence": 0
+    }
+  },
+  "last_updated": "2026-04-23T05:07:39.664052",
+  "version": "1.0"
+}

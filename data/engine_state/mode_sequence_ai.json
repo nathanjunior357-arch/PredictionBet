@@ -1,0 +1,5058 @@
+{
+  "current_mode_type": 2,
+  "current_target": "N",
+  "history": [
+    {
+      "season_id": 142,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:50.811555",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:50.832462",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 2,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:50.850990",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:50.874782",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:50.895951",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 5,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:50.916975",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:50.937635",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:50.959493",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:50.978005",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 9,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.001783",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 10,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.023383",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.043706",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.063377",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.085627",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 14,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.107827",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.123929",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.146451",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.168698",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 18,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.188801",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 19,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.210621",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.233304",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 21,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.251598",
+      "is_error": false
+    },
+    {
+      "season_id": 143,
+      "matchday": 22,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.270718",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.294085",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 2,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.316423",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 3,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.335483",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 4,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.359689",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.380334",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.403422",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.428569",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.453837",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.478222",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.501055",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.524819",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 12,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.547560",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 13,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.569584",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 14,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.592445",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.615397",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.634316",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.657374",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.677625",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.701446",
+      "is_error": false
+    },
+    {
+      "season_id": 144,
+      "matchday": 20,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.723668",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 1,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.748811",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.776554",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.797444",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 4,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.819175",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.846976",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 6,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.874803",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.903948",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.933680",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 9,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.956636",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.974589",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:51.995962",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 12,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.018442",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.042305",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 14,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.063650",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 15,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.091043",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.112445",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.136909",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 18,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.159928",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 19,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.183397",
+      "is_error": false
+    },
+    {
+      "season_id": 145,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.203970",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.266924",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.297858",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.319766",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 4,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.342357",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.368260",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 6,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.391303",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 7,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.411300",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 8,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.433959",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.456896",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.478630",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.502620",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 12,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.526421",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.550025",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 14,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.571017",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 15,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.592505",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 16,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.614322",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.636912",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.659989",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 19,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.686974",
+      "is_error": false
+    },
+    {
+      "season_id": 146,
+      "matchday": 20,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.709319",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.731787",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.757374",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.776338",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.798046",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.817490",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 6,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.841131",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 7,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.867076",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.902658",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.937143",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 10,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.961178",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 11,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:52.984667",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 12,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.002609",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.025466",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 14,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.044397",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.065451",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.090643",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.110116",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.131124",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.153645",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.176596",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 21,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.198992",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 22,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.218003",
+      "is_error": false
+    },
+    {
+      "season_id": 147,
+      "matchday": 23,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.242128",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.270376",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 2,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.298632",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.321766",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.341657",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.364853",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 8,
+      "total": 20,
+      "timestamp": "2026-11-12T09:26:53.392887",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.416866",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.440336",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 9,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.464108",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.488438",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.509173",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.532178",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.556612",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 14,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.582501",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.602341",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.626028",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.650575",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.675482",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.700735",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.726275",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 21,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.752819",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 22,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.775165",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 23,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.800677",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 24,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.824900",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 25,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.848026",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 26,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.870693",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 27,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.891829",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 28,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.914341",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 29,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.938042",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 30,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.958333",
+      "is_error": false
+    },
+    {
+      "season_id": 148,
+      "matchday": 31,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 2,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:53.979880",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.002622",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 2,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.028387",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.051550",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.076967",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 5,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 2,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.099701",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 6,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.124016",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.147409",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.170324",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 9,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.192115",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 10,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.216031",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.556347",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.611201",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.632107",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 14,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.653829",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.671665",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.689912",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.711287",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 18,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.729391",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.748171",
+      "is_error": false
+    },
+    {
+      "season_id": 149,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.771003",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 1,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.795800",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.815883",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.838777",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.859266",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.881860",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.902060",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 7,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.921426",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.940309",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.961604",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:54.998632",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.024964",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 12,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.049361",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 13,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.074034",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 14,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.097224",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.118168",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.141228",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.170657",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.204311",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.234368",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.260686",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 21,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.282888",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 22,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.306778",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 23,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.333188",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 24,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.362572",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 25,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.386723",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 26,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.406292",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 27,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.428793",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 28,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.449764",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 29,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.513761",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 30,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.554181",
+      "is_error": false
+    },
+    {
+      "season_id": 150,
+      "matchday": 31,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.580078",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.604336",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.628886",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 3,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.651638",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 4,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.673723",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.694105",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 6,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.713088",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.733888",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.757328",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.784951",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 10,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.807426",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.829154",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.849198",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.873521",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 14,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.897836",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 15,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.921142",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.944366",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.967205",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:55.998006",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.028930",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.080068",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 21,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.104452",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 22,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.128709",
+      "is_error": false
+    },
+    {
+      "season_id": 151,
+      "matchday": 23,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.151073",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.172836",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.196519",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.222619",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 4,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.244512",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.264820",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.288183",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.305128",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.327266",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.347694",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.370307",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.393395",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.416533",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.439062",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 14,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.461227",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.479695",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.499426",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.522256",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 18,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.546145",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.565680",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.587208",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 21,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.607546",
+      "is_error": false
+    },
+    {
+      "season_id": 152,
+      "matchday": 22,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.628550",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 1,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.648100",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 2,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.670796",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 3,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.690215",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.711158",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.733028",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 6,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.755243",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 7,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.778059",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.803754",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.828391",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.847806",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.870371",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.893186",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.911042",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 14,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.929704",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.951704",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.973448",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 17,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:56.995120",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.015522",
+      "is_error": false
+    },
+    {
+      "season_id": 153,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.038332",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.059979",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 2,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.082224",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.104371",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.127254",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.149284",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.171393",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.193763",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 8,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.216196",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 9,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.236915",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 10,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.260352",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.283984",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 12,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.303139",
+      "is_error": false
+    },
+    {
+      "season_id": 154,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.324553",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.343437",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.368673",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 3,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.390334",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 4,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.413691",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 5,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.437539",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.461525",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.482071",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.505213",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.527873",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.552121",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.576722",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 12,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.600930",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 13,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.622641",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 14,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.647551",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.670818",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 16,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.694070",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 17,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.717462",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 18,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.739570",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 19,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.762788",
+      "is_error": false
+    },
+    {
+      "season_id": 155,
+      "matchday": 20,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.785631",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.806660",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 2,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.828961",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 3,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.850344",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 4,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.872208",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.893957",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 6,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.916674",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.938668",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 8,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.962344",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:57.984659",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.004569",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.029922",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.053486",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 13,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.075445",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 14,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.095630",
+      "is_error": false
+    },
+    {
+      "season_id": 156,
+      "matchday": 15,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.117952",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.140788",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 2,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.167110",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.187791",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.210043",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 5,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.228279",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.251271",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.273873",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.296177",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.319379",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 10,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.345596",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 11,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.369306",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.391724",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.413247",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 14,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.435359",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 15,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.458132",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 16,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.480205",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 17,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.501568",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 18,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.521047",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.550470",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.576698",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 21,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.603908",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 22,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.634181",
+      "is_error": false
+    },
+    {
+      "season_id": 157,
+      "matchday": 23,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.658252",
+      "is_error": false
+    },
+    {
+      "season_id": 158,
+      "matchday": 13,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.679370",
+      "is_error": false
+    },
+    {
+      "season_id": 158,
+      "matchday": 14,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.700674",
+      "is_error": false
+    },
+    {
+      "season_id": 158,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.721062",
+      "is_error": false
+    },
+    {
+      "season_id": 158,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.743696",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.765232",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.785134",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.807019",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.826093",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.846440",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 6,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.876705",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 7,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.898418",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.920040",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.943900",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.966525",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:58.989939",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 12,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 2,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.014622",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.040304",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 14,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.067756",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 15,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.093856",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.117784",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.149856",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.191187",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 19,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.227798",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 20,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.253034",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 21,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.276497",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 22,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.299353",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 23,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.317445",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 24,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.335300",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 25,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.353504",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 26,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.373573",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 27,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.396811",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 28,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.417266",
+      "is_error": false
+    },
+    {
+      "season_id": 159,
+      "matchday": 29,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.439243",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.463529",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.482875",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.506257",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.526355",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.547129",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.567598",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 7,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 8,
+      "total": 20,
+      "timestamp": "2026-11-12T09:26:59.594741",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 8,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.614001",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.637513",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 10,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.660095",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 11,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.683413",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.707303",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 13,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.727366",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 14,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.750731",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 15,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.771588",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 16,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.793019",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 17,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.816180",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.842283",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 19,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.863970",
+      "is_error": false
+    },
+    {
+      "season_id": 161,
+      "matchday": 20,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.883590",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 1,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.905286",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.928263",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 3,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.951137",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.973755",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:26:59.997335",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.018752",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.055583",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.082478",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 9,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.108906",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 10,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.133820",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.164138",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 12,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.189265",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 13,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.212812",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 14,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.232503",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 15,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.253860",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 16,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.271180",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.290465",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.309337",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.331723",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.352556",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 21,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.373852",
+      "is_error": false
+    },
+    {
+      "season_id": 162,
+      "matchday": 22,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.394162",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.418509",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.443202",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 3,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.466779",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.491285",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.513615",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 6,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.533399",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 7,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.552303",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.572853",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.609185",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.655537",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.677014",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.699954",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 13,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.721783",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 14,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.746210",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.768012",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 16,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.790344",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 17,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.816648",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 18,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.841080",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 19,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.865177",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 20,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.889958",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 21,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.911527",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 22,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.934570",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 23,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.957879",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 24,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:00.981636",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 25,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.002330",
+      "is_error": false
+    },
+    {
+      "season_id": 163,
+      "matchday": 26,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.026809",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.054072",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 2,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 2,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.077117",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.100292",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.125522",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.149435",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.173599",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.199388",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 8,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.225127",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 9,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.255644",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.276928",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.299534",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.324026",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.347637",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 14,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.372003",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 15,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.391778",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 16,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.416065",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 17,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.442121",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 18,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.467067",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.498119",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 20,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.522411",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 21,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.548778",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 22,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.573603",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 23,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.599227",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 24,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.630265",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 25,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.658085",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 26,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.686974",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 27,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.714385",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 28,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.744493",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 29,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.775877",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 30,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.804607",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 31,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.824789",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 32,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.845294",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 33,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.863992",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 34,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.882196",
+      "is_error": false
+    },
+    {
+      "season_id": 164,
+      "matchday": 35,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.903605",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.929909",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.954311",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.974914",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:01.997213",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 5,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.021036",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 6,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.040688",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 7,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.064781",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.090530",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.114885",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 10,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.137471",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.159866",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 12,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.178985",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 13,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.199356",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 14,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.220971",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 15,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.240465",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 16,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.263254",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 17,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.291639",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.313865",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 19,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.370516",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 20,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.396928",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 21,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.418508",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 22,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.440793",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 23,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.462047",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 24,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 5,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.481125",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 25,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.503312",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 26,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.521967",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 27,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.544521",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 28,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.563882",
+      "is_error": false
+    },
+    {
+      "season_id": 165,
+      "matchday": 29,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.586398",
+      "is_error": false
+    },
+    {
+      "season_id": 166,
+      "matchday": 1,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.604129",
+      "is_error": false
+    },
+    {
+      "season_id": 166,
+      "matchday": 2,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.626843",
+      "is_error": false
+    },
+    {
+      "season_id": 166,
+      "matchday": 3,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.645491",
+      "is_error": false
+    },
+    {
+      "season_id": 166,
+      "matchday": 4,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.667794",
+      "is_error": false
+    },
+    {
+      "season_id": 166,
+      "matchday": 5,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 7,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.689694",
+      "is_error": false
+    },
+    {
+      "season_id": 166,
+      "matchday": 6,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 6,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.710980",
+      "is_error": false
+    },
+    {
+      "season_id": 166,
+      "matchday": 7,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 3,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.732402",
+      "is_error": false
+    },
+    {
+      "season_id": 166,
+      "matchday": 8,
+      "mode_type": 2,
+      "target": "V",
+      "hits": 8,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.756667",
+      "is_error": false
+    },
+    {
+      "season_id": 166,
+      "matchday": 9,
+      "mode_type": 2,
+      "target": "N",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.780070",
+      "is_error": false
+    },
+    {
+      "season_id": 166,
+      "matchday": 10,
+      "mode_type": 1,
+      "target": "V",
+      "hits": 4,
+      "total": 10,
+      "timestamp": "2026-11-12T09:27:02.803702",
+      "is_error": false,
+      "settled_at": "2026-11-12T09:34:03.565902"
+    },
+    {
+      "season_id": 166,
+      "matchday": 11,
+      "mode_type": 2,
+      "target": "N",
+      "hits": null,
+      "total": null,
+      "timestamp": "2026-11-12T09:34:03.722717",
+      "is_error": null
+    },
+    {
+      "season_id": 166,
+      "matchday": 18,
+      "mode_type": 2,
+      "target": "N",
+      "hits": null,
+      "total": null,
+      "timestamp": "2026-11-12T09:40:42.731787",
+      "is_error": null
+    }
+  ],
+  "error_counts": {
+    "2": {
+      "recent_errors": 0,
+      "recent_successes": 2058
+    },
+    "1": {
+      "recent_errors": 0,
+      "recent_successes": 1298
+    }
+  },
+  "last_decision": {
+    "matchday": 18,
+    "season_id": 166,
+    "recommended_mode": 2,
+    "target": "N",
+    "confidence": 0.862904550681781,
+    "mode1_score": 0.3185477246591096,
+    "mode2_score": 0.6814522753408905,
+    "reasoning": {
+      "pattern_hits": 20,
+      "mode1_base": 0.3185477246591096,
+      "mode2_base": 0.6814522753408905,
+      "mode1_adjustment": 0.0,
+      "mode2_adjustment": 0.0,
+      "pattern_detail": [
+        "J6 S96: Mode 2 → 9/10 [fenêtre=5, poids=5.00]",
+        "J6 S96: Mode 2 → 9/10 [fenêtre=4, poids=4.00]",
+        "J12 S116: Mode 2 → 6/10 [fenêtre=4, poids=4.00]",
+        "J12 S117: Mode 2 → 6/10 [fenêtre=4, poids=4.00]",
+        "J12 S118: Mode 2 → 6/10 [fenêtre=4, poids=4.00]",
+        "J12 S119: Mode 2 → 6/10 [fenêtre=4, poids=4.00]",
+        "J16 S152: Mode 1 → 5/10 [fenêtre=4, poids=4.00]",
+        "J13 S157: Mode 2 → 6/10 [fenêtre=4, poids=4.00]",
+        "J17 S157: Mode 1 → 5/10 [fenêtre=4, poids=4.00]",
+        "J16 S164: Mode 2 → 7/10 [fenêtre=4, poids=4.80]",
+        "J6 S96: Mode 2 → 9/10 [fenêtre=3, poids=3.00]",
+        "J8 S103: Mode 2 → 7/10 [fenêtre=3, poids=3.00]",
+        "J12 S116: Mode 2 → 6/10 [fenêtre=3, poids=3.00]",
+        "J12 S117: Mode 2 → 6/10 [fenêtre=3, poids=3.00]",
+        "J12 S118: Mode 2 → 6/10 [fenêtre=3, poids=3.00]",
+        "J12 S119: Mode 2 → 6/10 [fenêtre=3, poids=3.00]",
+        "J16 S120: Mode 2 → 6/10 [fenêtre=3, poids=3.00]",
+        "J18 S124: Mode 2 → 6/10 [fenêtre=3, poids=3.00]",
+        "J34 S132: Mode 2 → 6/10 [fenêtre=3, poids=3.00]",
+        "J7 S136: Mode 2 → 6/10 [fenêtre=3, poids=3.00]"
+      ],
+      "decision": "Mode 2 supérieur (0.681 > 0.319)"
+    },
+    "timestamp": "2026-11-12T09:40:42.723694"
+  },
+  "total_decisions": 13
+}

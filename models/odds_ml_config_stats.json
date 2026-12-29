@@ -1,0 +1,8355 @@
+{
+  "pattern_stats": {
+    "1.5_4.5_6.75": {
+      "total": 40,
+      "V": 27,
+      "N": 7,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_3.0_2.25": {
+      "total": 160,
+      "V": 46,
+      "N": 45,
+      "D": 69,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_7.5": {
+      "total": 28,
+      "V": 22,
+      "N": 2,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_12.75": {
+      "total": 30,
+      "V": 21,
+      "N": 8,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.75_6.0": {
+      "total": 93,
+      "V": 46,
+      "N": 32,
+      "D": 15,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.75_7.25": {
+      "total": 14,
+      "V": 8,
+      "N": 4,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_18.0": {
+      "total": 12,
+      "V": 9,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.0_3.25": {
+      "total": 290,
+      "V": 105,
+      "N": 97,
+      "D": 88,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_4.0_3.25": {
+      "total": 21,
+      "V": 13,
+      "N": 2,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.0_4.0": {
+      "total": 501,
+      "V": 246,
+      "N": 151,
+      "D": 104,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.75_2.75_2.25": {
+      "total": 113,
+      "V": 28,
+      "N": 31,
+      "D": 54,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.75_3.0": {
+      "total": 86,
+      "V": 29,
+      "N": 24,
+      "D": 33,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_2.75_3.75": {
+      "total": 286,
+      "V": 122,
+      "N": 100,
+      "D": 64,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_2.5_3.0": {
+      "total": 23,
+      "V": 4,
+      "N": 8,
+      "D": 11,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.75_3.5_1.75": {
+      "total": 128,
+      "V": 26,
+      "N": 34,
+      "D": 68,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.75_5.25": {
+      "total": 174,
+      "V": 84,
+      "N": 58,
+      "D": 32,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_2.75_3.0": {
+      "total": 313,
+      "V": 112,
+      "N": 103,
+      "D": 98,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.5_2.75": {
+      "total": 209,
+      "V": 82,
+      "N": 61,
+      "D": 66,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_9.0": {
+      "total": 33,
+      "V": 21,
+      "N": 10,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.25_3.25": {
+      "total": 282,
+      "V": 128,
+      "N": 85,
+      "D": 69,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.5_4.25": {
+      "total": 43,
+      "V": 20,
+      "N": 16,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.0_4.5": {
+      "total": 373,
+      "V": 180,
+      "N": 118,
+      "D": 75,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.25_2.75": {
+      "total": 300,
+      "V": 114,
+      "N": 92,
+      "D": 94,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.5_3.0": {
+      "total": 8,
+      "V": 4,
+      "N": 2,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_7.5": {
+      "total": 65,
+      "V": 41,
+      "N": 14,
+      "D": 10,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_8.25": {
+      "total": 54,
+      "V": 39,
+      "N": 10,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_5.25": {
+      "total": 199,
+      "V": 108,
+      "N": 63,
+      "D": 28,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.0_4.25": {
+      "total": 250,
+      "V": 108,
+      "N": 89,
+      "D": 53,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.75_5.0": {
+      "total": 356,
+      "V": 176,
+      "N": 110,
+      "D": 70,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_17.5": {
+      "total": 13,
+      "V": 10,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_3.0_3.0": {
+      "total": 100,
+      "V": 42,
+      "N": 26,
+      "D": 32,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_7.75": {
+      "total": 31,
+      "V": 19,
+      "N": 10,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_11.5": {
+      "total": 26,
+      "V": 19,
+      "N": 6,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_2.75_4.0": {
+      "total": 264,
+      "V": 116,
+      "N": 84,
+      "D": 64,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.25_4.0": {
+      "total": 411,
+      "V": 202,
+      "N": 118,
+      "D": 91,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.25_3.75_1.75": {
+      "total": 86,
+      "V": 21,
+      "N": 19,
+      "D": 46,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_10.25": {
+      "total": 40,
+      "V": 28,
+      "N": 8,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.0_3.5": {
+      "total": 534,
+      "V": 235,
+      "N": 185,
+      "D": 114,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_6.75": {
+      "total": 63,
+      "V": 37,
+      "N": 15,
+      "D": 11,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.5_3.0_2.25": {
+      "total": 339,
+      "V": 81,
+      "N": 118,
+      "D": 140,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_18.25": {
+      "total": 19,
+      "V": 18,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.75_4.75": {
+      "total": 188,
+      "V": 103,
+      "N": 38,
+      "D": 47,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_2.5_3.0": {
+      "total": 157,
+      "V": 45,
+      "N": 65,
+      "D": 47,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_3.25_2.5": {
+      "total": 210,
+      "V": 73,
+      "N": 74,
+      "D": 63,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.5_3.75_1.75": {
+      "total": 45,
+      "V": 10,
+      "N": 14,
+      "D": 21,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.25_3.5": {
+      "total": 317,
+      "V": 117,
+      "N": 100,
+      "D": 100,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_15.75": {
+      "total": 8,
+      "V": 6,
+      "N": 0,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_7.0": {
+      "total": 37,
+      "V": 17,
+      "N": 13,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_5.5": {
+      "total": 57,
+      "V": 36,
+      "N": 15,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_5.5": {
+      "total": 29,
+      "V": 17,
+      "N": 8,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_9.5": {
+      "total": 21,
+      "V": 17,
+      "N": 2,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_3.25_2.25": {
+      "total": 87,
+      "V": 26,
+      "N": 27,
+      "D": 34,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.75_3.75": {
+      "total": 43,
+      "V": 21,
+      "N": 11,
+      "D": 11,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_11.0": {
+      "total": 11,
+      "V": 6,
+      "N": 5,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_6.0": {
+      "total": 53,
+      "V": 30,
+      "N": 17,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.75_4.75": {
+      "total": 304,
+      "V": 145,
+      "N": 111,
+      "D": 48,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.25_3.25_2.0": {
+      "total": 119,
+      "V": 29,
+      "N": 28,
+      "D": 62,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_17.25": {
+      "total": 14,
+      "V": 10,
+      "N": 4,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "6.0_4.5_1.5": {
+      "total": 13,
+      "V": 2,
+      "N": 4,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_5.75": {
+      "total": 169,
+      "V": 100,
+      "N": 40,
+      "D": 29,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_3.0_2.75": {
+      "total": 583,
+      "V": 198,
+      "N": 185,
+      "D": 200,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_2.75_2.75": {
+      "total": 205,
+      "V": 61,
+      "N": 72,
+      "D": 72,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.25_3.0": {
+      "total": 236,
+      "V": 97,
+      "N": 77,
+      "D": 62,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_8.75": {
+      "total": 22,
+      "V": 16,
+      "N": 5,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.5_4.0": {
+      "total": 78,
+      "V": 34,
+      "N": 24,
+      "D": 20,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.5_7.5": {
+      "total": 12,
+      "V": 5,
+      "N": 6,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_4.75": {
+      "total": 87,
+      "V": 42,
+      "N": 22,
+      "D": 23,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_12.75": {
+      "total": 16,
+      "V": 12,
+      "N": 2,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_17.25": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.5_3.5": {
+      "total": 180,
+      "V": 90,
+      "N": 45,
+      "D": 45,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_15.0": {
+      "total": 5,
+      "V": 4,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.25_4.0_1.75": {
+      "total": 4,
+      "V": 1,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.0_3.0_2.0": {
+      "total": 187,
+      "V": 46,
+      "N": 66,
+      "D": 75,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.5_3.25_2.25": {
+      "total": 74,
+      "V": 36,
+      "N": 14,
+      "D": 24,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_2.75_3.5": {
+      "total": 217,
+      "V": 88,
+      "N": 79,
+      "D": 50,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_2.75_4.25": {
+      "total": 201,
+      "V": 92,
+      "N": 59,
+      "D": 50,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_5.5": {
+      "total": 105,
+      "V": 64,
+      "N": 24,
+      "D": 17,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_5.5": {
+      "total": 134,
+      "V": 77,
+      "N": 42,
+      "D": 15,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_4.75": {
+      "total": 165,
+      "V": 85,
+      "N": 43,
+      "D": 37,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_6.5": {
+      "total": 35,
+      "V": 22,
+      "N": 12,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_4.75": {
+      "total": 86,
+      "V": 47,
+      "N": 25,
+      "D": 14,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_2.75_3.25": {
+      "total": 163,
+      "V": 60,
+      "N": 48,
+      "D": 55,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_9.75": {
+      "total": 45,
+      "V": 29,
+      "N": 13,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_4.0_5.0": {
+      "total": 57,
+      "V": 32,
+      "N": 11,
+      "D": 14,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.25_3.5": {
+      "total": 157,
+      "V": 77,
+      "N": 41,
+      "D": 39,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.5_2.75_2.5": {
+      "total": 205,
+      "V": 51,
+      "N": 81,
+      "D": 73,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_5.75": {
+      "total": 92,
+      "V": 55,
+      "N": 22,
+      "D": 15,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "7.75_3.75_1.5": {
+      "total": 13,
+      "V": 3,
+      "N": 4,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_6.25": {
+      "total": 74,
+      "V": 45,
+      "N": 22,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_3.75_2.0": {
+      "total": 69,
+      "V": 22,
+      "N": 13,
+      "D": 34,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_7.75": {
+      "total": 22,
+      "V": 14,
+      "N": 5,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_12.75": {
+      "total": 24,
+      "V": 21,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.0_3.0": {
+      "total": 369,
+      "V": 153,
+      "N": 111,
+      "D": 105,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.0_3.75": {
+      "total": 73,
+      "V": 28,
+      "N": 25,
+      "D": 20,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.5_3.25_2.0": {
+      "total": 113,
+      "V": 36,
+      "N": 28,
+      "D": 49,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.75_18.75": {
+      "total": 7,
+      "V": 6,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_3.0_2.75": {
+      "total": 78,
+      "V": 26,
+      "N": 27,
+      "D": 25,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.5_3.75": {
+      "total": 207,
+      "V": 101,
+      "N": 43,
+      "D": 63,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_6.75": {
+      "total": 49,
+      "V": 30,
+      "N": 9,
+      "D": 10,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.5_3.25": {
+      "total": 198,
+      "V": 78,
+      "N": 57,
+      "D": 63,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_5.75": {
+      "total": 188,
+      "V": 89,
+      "N": 52,
+      "D": 47,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_2.5_4.5": {
+      "total": 53,
+      "V": 23,
+      "N": 16,
+      "D": 14,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.25_3.0_2.0": {
+      "total": 132,
+      "V": 28,
+      "N": 46,
+      "D": 58,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.25_4.25": {
+      "total": 125,
+      "V": 70,
+      "N": 37,
+      "D": 18,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.0_4.75": {
+      "total": 317,
+      "V": 154,
+      "N": 99,
+      "D": 64,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_3.5_2.5": {
+      "total": 182,
+      "V": 70,
+      "N": 39,
+      "D": 73,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.0_3.75": {
+      "total": 412,
+      "V": 183,
+      "N": 131,
+      "D": 98,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.25_3.75": {
+      "total": 397,
+      "V": 188,
+      "N": 117,
+      "D": 92,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_2.5_4.0": {
+      "total": 36,
+      "V": 11,
+      "N": 16,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.75_5.5": {
+      "total": 46,
+      "V": 27,
+      "N": 11,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_2.75_3.5": {
+      "total": 27,
+      "V": 14,
+      "N": 6,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_3.0_2.5": {
+      "total": 173,
+      "V": 50,
+      "N": 53,
+      "D": 70,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_11.5": {
+      "total": 25,
+      "V": 20,
+      "N": 3,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_8.0": {
+      "total": 50,
+      "V": 33,
+      "N": 15,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.25_6.5": {
+      "total": 14,
+      "V": 8,
+      "N": 4,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.0_3.5_1.75": {
+      "total": 117,
+      "V": 23,
+      "N": 35,
+      "D": 59,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_2.25_3.75": {
+      "total": 147,
+      "V": 48,
+      "N": 69,
+      "D": 30,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_5.5": {
+      "total": 89,
+      "V": 56,
+      "N": 19,
+      "D": 14,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.0_5.0": {
+      "total": 253,
+      "V": 114,
+      "N": 84,
+      "D": 55,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_8.5": {
+      "total": 7,
+      "V": 3,
+      "N": 4,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_12.0": {
+      "total": 7,
+      "V": 5,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_3.75_2.25": {
+      "total": 15,
+      "V": 5,
+      "N": 3,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_12.75": {
+      "total": 49,
+      "V": 38,
+      "N": 9,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_9.75": {
+      "total": 62,
+      "V": 48,
+      "N": 9,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_7.0": {
+      "total": 58,
+      "V": 32,
+      "N": 17,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_7.25": {
+      "total": 33,
+      "V": 20,
+      "N": 9,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.0_3.25": {
+      "total": 186,
+      "V": 67,
+      "N": 72,
+      "D": 47,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.5_3.75_1.75": {
+      "total": 62,
+      "V": 12,
+      "N": 14,
+      "D": 36,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_2.5_3.5": {
+      "total": 30,
+      "V": 9,
+      "N": 13,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.75_5.75": {
+      "total": 67,
+      "V": 38,
+      "N": 21,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_3.0_2.5": {
+      "total": 101,
+      "V": 29,
+      "N": 33,
+      "D": 39,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_7.75": {
+      "total": 27,
+      "V": 18,
+      "N": 1,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_3.25_2.25": {
+      "total": 67,
+      "V": 14,
+      "N": 22,
+      "D": 31,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_8.25": {
+      "total": 17,
+      "V": 12,
+      "N": 4,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_7.25": {
+      "total": 55,
+      "V": 33,
+      "N": 15,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_6.0": {
+      "total": 164,
+      "V": 92,
+      "N": 45,
+      "D": 27,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.75_4.5": {
+      "total": 88,
+      "V": 53,
+      "N": 23,
+      "D": 12,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.75_3.25_1.75": {
+      "total": 92,
+      "V": 19,
+      "N": 26,
+      "D": 47,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_5.75": {
+      "total": 78,
+      "V": 54,
+      "N": 16,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_3.5_2.25": {
+      "total": 77,
+      "V": 20,
+      "N": 23,
+      "D": 34,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.5_3.25_2.0": {
+      "total": 13,
+      "V": 5,
+      "N": 2,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.75_3.0_2.25": {
+      "total": 189,
+      "V": 54,
+      "N": 53,
+      "D": 82,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.75_4.5": {
+      "total": 235,
+      "V": 116,
+      "N": 79,
+      "D": 40,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_5.0": {
+      "total": 38,
+      "V": 23,
+      "N": 11,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_14.0": {
+      "total": 7,
+      "V": 4,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_7.5": {
+      "total": 70,
+      "V": 40,
+      "N": 18,
+      "D": 12,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_11.0": {
+      "total": 21,
+      "V": 16,
+      "N": 2,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_8.25": {
+      "total": 47,
+      "V": 32,
+      "N": 10,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_4.0_4.5": {
+      "total": 46,
+      "V": 24,
+      "N": 13,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_10.75": {
+      "total": 35,
+      "V": 27,
+      "N": 6,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_6.0": {
+      "total": 74,
+      "V": 46,
+      "N": 18,
+      "D": 10,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.75_2.75": {
+      "total": 60,
+      "V": 29,
+      "N": 11,
+      "D": 20,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.0_2.5_2.25": {
+      "total": 19,
+      "V": 6,
+      "N": 7,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.5_3.5_1.75": {
+      "total": 94,
+      "V": 23,
+      "N": 29,
+      "D": 42,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.25_3.25": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.0_3.25_2.0": {
+      "total": 122,
+      "V": 39,
+      "N": 33,
+      "D": 50,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_7.75": {
+      "total": 21,
+      "V": 15,
+      "N": 3,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_2.5_4.75": {
+      "total": 71,
+      "V": 34,
+      "N": 25,
+      "D": 12,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_12.5": {
+      "total": 41,
+      "V": 31,
+      "N": 7,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_10.75": {
+      "total": 21,
+      "V": 18,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_7.5": {
+      "total": 37,
+      "V": 25,
+      "N": 6,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_13.25": {
+      "total": 28,
+      "V": 20,
+      "N": 8,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_8.0": {
+      "total": 50,
+      "V": 32,
+      "N": 10,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.0_4.0": {
+      "total": 149,
+      "V": 73,
+      "N": 43,
+      "D": 33,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.75_5.0": {
+      "total": 132,
+      "V": 84,
+      "N": 31,
+      "D": 17,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.5_6.5": {
+      "total": 12,
+      "V": 6,
+      "N": 1,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_2.75_2.5": {
+      "total": 125,
+      "V": 42,
+      "N": 38,
+      "D": 45,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_6.5": {
+      "total": 28,
+      "V": 20,
+      "N": 5,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.0_2.75_2.25": {
+      "total": 69,
+      "V": 18,
+      "N": 30,
+      "D": 21,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_9.5": {
+      "total": 34,
+      "V": 21,
+      "N": 8,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_7.75": {
+      "total": 67,
+      "V": 46,
+      "N": 13,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_2.25_3.25": {
+      "total": 68,
+      "V": 22,
+      "N": 30,
+      "D": 16,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_6.75": {
+      "total": 39,
+      "V": 29,
+      "N": 7,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.75_4.5_1.5": {
+      "total": 28,
+      "V": 4,
+      "N": 4,
+      "D": 20,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_10.0": {
+      "total": 32,
+      "V": 23,
+      "N": 5,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_7.25": {
+      "total": 19,
+      "V": 14,
+      "N": 3,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.25_4.5": {
+      "total": 109,
+      "V": 54,
+      "N": 28,
+      "D": 27,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_8.5": {
+      "total": 26,
+      "V": 15,
+      "N": 10,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.5_2.5": {
+      "total": 124,
+      "V": 48,
+      "N": 37,
+      "D": 39,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_8.0": {
+      "total": 55,
+      "V": 40,
+      "N": 7,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_6.0": {
+      "total": 61,
+      "V": 40,
+      "N": 11,
+      "D": 10,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_14.5": {
+      "total": 10,
+      "V": 5,
+      "N": 5,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_4.0_3.5": {
+      "total": 66,
+      "V": 37,
+      "N": 13,
+      "D": 16,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_8.25": {
+      "total": 31,
+      "V": 14,
+      "N": 10,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.75_5.5": {
+      "total": 129,
+      "V": 72,
+      "N": 37,
+      "D": 20,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_6.75": {
+      "total": 34,
+      "V": 18,
+      "N": 8,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.5_2.5_2.5": {
+      "total": 90,
+      "V": 17,
+      "N": 41,
+      "D": 32,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_7.75": {
+      "total": 42,
+      "V": 26,
+      "N": 8,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_7.0": {
+      "total": 55,
+      "V": 34,
+      "N": 16,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_14.0": {
+      "total": 21,
+      "V": 14,
+      "N": 4,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_8.0": {
+      "total": 21,
+      "V": 11,
+      "N": 9,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.75_4.25": {
+      "total": 66,
+      "V": 37,
+      "N": 18,
+      "D": 11,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.5_7.75": {
+      "total": 40,
+      "V": 15,
+      "N": 15,
+      "D": 10,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_8.5": {
+      "total": 39,
+      "V": 27,
+      "N": 8,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.75_6.0": {
+      "total": 38,
+      "V": 20,
+      "N": 14,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.75_2.5": {
+      "total": 138,
+      "V": 59,
+      "N": 34,
+      "D": 45,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_6.0": {
+      "total": 63,
+      "V": 35,
+      "N": 16,
+      "D": 12,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.0_3.0_2.25": {
+      "total": 104,
+      "V": 23,
+      "N": 29,
+      "D": 52,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_12.25": {
+      "total": 20,
+      "V": 16,
+      "N": 1,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.75_4.25": {
+      "total": 90,
+      "V": 39,
+      "N": 23,
+      "D": 28,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_8.0": {
+      "total": 31,
+      "V": 18,
+      "N": 7,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_17.25": {
+      "total": 13,
+      "V": 9,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_2.75_2.75": {
+      "total": 20,
+      "V": 7,
+      "N": 6,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_5.0": {
+      "total": 98,
+      "V": 47,
+      "N": 34,
+      "D": 17,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_5.75": {
+      "total": 11,
+      "V": 8,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_5.25": {
+      "total": 140,
+      "V": 89,
+      "N": 36,
+      "D": 15,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.75_5.25": {
+      "total": 56,
+      "V": 37,
+      "N": 12,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.5_3.0": {
+      "total": 286,
+      "V": 109,
+      "N": 77,
+      "D": 100,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_5.0": {
+      "total": 58,
+      "V": 23,
+      "N": 17,
+      "D": 18,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_2.75_3.0": {
+      "total": 10,
+      "V": 4,
+      "N": 3,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_4.5": {
+      "total": 85,
+      "V": 34,
+      "N": 29,
+      "D": 22,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_6.25": {
+      "total": 48,
+      "V": 32,
+      "N": 11,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "8.25_3.75_1.5": {
+      "total": 24,
+      "V": 1,
+      "N": 8,
+      "D": 15,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_10.75": {
+      "total": 11,
+      "V": 9,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_5.0": {
+      "total": 107,
+      "V": 55,
+      "N": 39,
+      "D": 13,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_7.5": {
+      "total": 73,
+      "V": 40,
+      "N": 26,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_2.5_4.25": {
+      "total": 19,
+      "V": 6,
+      "N": 9,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_12.0": {
+      "total": 12,
+      "V": 9,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_7.0": {
+      "total": 32,
+      "V": 22,
+      "N": 6,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.0_3.5_1.75": {
+      "total": 11,
+      "V": 3,
+      "N": 5,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_7.0": {
+      "total": 33,
+      "V": 23,
+      "N": 6,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_7.25": {
+      "total": 26,
+      "V": 18,
+      "N": 8,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_10.5": {
+      "total": 13,
+      "V": 10,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_5.5": {
+      "total": 40,
+      "V": 21,
+      "N": 11,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_18.5": {
+      "total": 19,
+      "V": 16,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_6.75": {
+      "total": 27,
+      "V": 17,
+      "N": 7,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.75_2.75_2.5": {
+      "total": 85,
+      "V": 17,
+      "N": 27,
+      "D": 41,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.5_18.25": {
+      "total": 8,
+      "V": 5,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_3.25_2.75": {
+      "total": 137,
+      "V": 50,
+      "N": 34,
+      "D": 53,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_18.0": {
+      "total": 15,
+      "V": 12,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_11.25": {
+      "total": 7,
+      "V": 5,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.75_7.0": {
+      "total": 16,
+      "V": 5,
+      "N": 8,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_12.0": {
+      "total": 21,
+      "V": 18,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_2.75_4.5": {
+      "total": 51,
+      "V": 18,
+      "N": 19,
+      "D": 14,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "6.0_3.0_1.75": {
+      "total": 19,
+      "V": 4,
+      "N": 6,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.5_2.75": {
+      "total": 27,
+      "V": 7,
+      "N": 9,
+      "D": 11,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_9.75": {
+      "total": 43,
+      "V": 28,
+      "N": 10,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_18.25": {
+      "total": 17,
+      "V": 13,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_7.5": {
+      "total": 56,
+      "V": 29,
+      "N": 20,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_2.5_3.25": {
+      "total": 91,
+      "V": 31,
+      "N": 34,
+      "D": 26,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.75_5.75": {
+      "total": 30,
+      "V": 19,
+      "N": 9,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.25_3.5_1.75": {
+      "total": 20,
+      "V": 1,
+      "N": 7,
+      "D": 12,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_6.5": {
+      "total": 30,
+      "V": 16,
+      "N": 9,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_10.0": {
+      "total": 5,
+      "V": 3,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.5_4.0_1.75": {
+      "total": 40,
+      "V": 6,
+      "N": 15,
+      "D": 19,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_17.25": {
+      "total": 4,
+      "V": 3,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_7.5": {
+      "total": 39,
+      "V": 28,
+      "N": 7,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_10.0": {
+      "total": 51,
+      "V": 37,
+      "N": 12,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.75_3.75_1.75": {
+      "total": 58,
+      "V": 13,
+      "N": 13,
+      "D": 32,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.0_5.25": {
+      "total": 157,
+      "V": 80,
+      "N": 57,
+      "D": 20,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_9.25": {
+      "total": 22,
+      "V": 16,
+      "N": 5,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_18.0": {
+      "total": 18,
+      "V": 14,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_9.5": {
+      "total": 33,
+      "V": 20,
+      "N": 12,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_15.5": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_5.25": {
+      "total": 33,
+      "V": 15,
+      "N": 10,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_8.0": {
+      "total": 45,
+      "V": 26,
+      "N": 11,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_7.25": {
+      "total": 55,
+      "V": 30,
+      "N": 19,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_11.75": {
+      "total": 29,
+      "V": 20,
+      "N": 7,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_11.5": {
+      "total": 18,
+      "V": 12,
+      "N": 5,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.75_7.5": {
+      "total": 20,
+      "V": 10,
+      "N": 8,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_2.25_3.5": {
+      "total": 21,
+      "V": 13,
+      "N": 6,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_5.0": {
+      "total": 13,
+      "V": 6,
+      "N": 4,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_9.25": {
+      "total": 52,
+      "V": 35,
+      "N": 12,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_4.0_2.25": {
+      "total": 9,
+      "V": 3,
+      "N": 2,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_14.75": {
+      "total": 9,
+      "V": 6,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_11.0": {
+      "total": 15,
+      "V": 10,
+      "N": 5,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.0_3.25_1.75": {
+      "total": 57,
+      "V": 13,
+      "N": 15,
+      "D": 29,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.75_2.75_1.75": {
+      "total": 8,
+      "V": 1,
+      "N": 3,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_13.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_6.0": {
+      "total": 93,
+      "V": 51,
+      "N": 26,
+      "D": 16,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_8.75": {
+      "total": 43,
+      "V": 32,
+      "N": 8,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.5_3.0_2.0": {
+      "total": 37,
+      "V": 7,
+      "N": 10,
+      "D": 20,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_5.25": {
+      "total": 34,
+      "V": 20,
+      "N": 10,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_7.5": {
+      "total": 45,
+      "V": 29,
+      "N": 10,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_13.75": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_20.0": {
+      "total": 6,
+      "V": 5,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_10.5": {
+      "total": 31,
+      "V": 22,
+      "N": 7,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_3.25_2.5": {
+      "total": 117,
+      "V": 42,
+      "N": 28,
+      "D": 47,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_18.25": {
+      "total": 6,
+      "V": 4,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.75_16.25": {
+      "total": 5,
+      "V": 3,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_5.75": {
+      "total": 96,
+      "V": 57,
+      "N": 18,
+      "D": 21,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.75_3.25_2.0": {
+      "total": 114,
+      "V": 34,
+      "N": 32,
+      "D": 48,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.5_2.75_2.0": {
+      "total": 32,
+      "V": 8,
+      "N": 12,
+      "D": 12,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_5.0": {
+      "total": 45,
+      "V": 26,
+      "N": 9,
+      "D": 10,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_6.75": {
+      "total": 74,
+      "V": 40,
+      "N": 20,
+      "D": 14,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_12.5": {
+      "total": 29,
+      "V": 17,
+      "N": 8,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_4.0_4.25": {
+      "total": 33,
+      "V": 18,
+      "N": 10,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_11.5": {
+      "total": 16,
+      "V": 9,
+      "N": 5,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.75_3.25": {
+      "total": 125,
+      "V": 52,
+      "N": 33,
+      "D": 40,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_11.75": {
+      "total": 20,
+      "V": 17,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_2.75_3.25": {
+      "total": 53,
+      "V": 17,
+      "N": 17,
+      "D": 19,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_7.25": {
+      "total": 53,
+      "V": 26,
+      "N": 18,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_9.0": {
+      "total": 12,
+      "V": 9,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_11.75": {
+      "total": 11,
+      "V": 10,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_8.0": {
+      "total": 50,
+      "V": 29,
+      "N": 12,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_6.25": {
+      "total": 52,
+      "V": 33,
+      "N": 10,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_2.5_3.0": {
+      "total": 69,
+      "V": 17,
+      "N": 28,
+      "D": 24,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_13.0": {
+      "total": 4,
+      "V": 3,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_3.75_2.5": {
+      "total": 22,
+      "V": 8,
+      "N": 7,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_2.5_4.25": {
+      "total": 33,
+      "V": 15,
+      "N": 9,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.0_7.0": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "7.75_3.5_1.5": {
+      "total": 26,
+      "V": 1,
+      "N": 6,
+      "D": 19,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_10.0": {
+      "total": 11,
+      "V": 8,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_13.0": {
+      "total": 13,
+      "V": 10,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_15.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_4.0": {
+      "total": 3,
+      "V": 0,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_2.75_3.75": {
+      "total": 34,
+      "V": 16,
+      "N": 13,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_13.75": {
+      "total": 12,
+      "V": 9,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_3.75_2.25": {
+      "total": 143,
+      "V": 49,
+      "N": 29,
+      "D": 65,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_7.25": {
+      "total": 33,
+      "V": 14,
+      "N": 13,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_8.0": {
+      "total": 27,
+      "V": 19,
+      "N": 7,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.0_3.75_2.0": {
+      "total": 1,
+      "V": 0,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_12.25": {
+      "total": 27,
+      "V": 18,
+      "N": 5,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_7.0": {
+      "total": 73,
+      "V": 48,
+      "N": 11,
+      "D": 14,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_19.25": {
+      "total": 9,
+      "V": 7,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_7.0": {
+      "total": 32,
+      "V": 20,
+      "N": 7,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_8.75": {
+      "total": 10,
+      "V": 8,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.5_2.75_2.25": {
+      "total": 11,
+      "V": 1,
+      "N": 4,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_6.25": {
+      "total": 18,
+      "V": 9,
+      "N": 6,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_12.0": {
+      "total": 9,
+      "V": 5,
+      "N": 4,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_10.75": {
+      "total": 6,
+      "V": 4,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.5_4.5_1.5": {
+      "total": 45,
+      "V": 8,
+      "N": 8,
+      "D": 29,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_2.25_3.25": {
+      "total": 12,
+      "V": 4,
+      "N": 4,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_7.25": {
+      "total": 24,
+      "V": 16,
+      "N": 4,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_7.75": {
+      "total": 55,
+      "V": 38,
+      "N": 14,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.25_17.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_11.75": {
+      "total": 16,
+      "V": 10,
+      "N": 3,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_15.0": {
+      "total": 21,
+      "V": 14,
+      "N": 7,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.75_4.0_1.75": {
+      "total": 32,
+      "V": 5,
+      "N": 3,
+      "D": 24,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_12.75": {
+      "total": 14,
+      "V": 11,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_7.25": {
+      "total": 53,
+      "V": 29,
+      "N": 20,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.75_6.5": {
+      "total": 23,
+      "V": 15,
+      "N": 3,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_2.5_5.0": {
+      "total": 53,
+      "V": 22,
+      "N": 20,
+      "D": 11,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_13.25": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_8.25": {
+      "total": 15,
+      "V": 9,
+      "N": 4,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "6.0_2.75_1.75": {
+      "total": 9,
+      "V": 2,
+      "N": 1,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_3.0_2.5": {
+      "total": 25,
+      "V": 6,
+      "N": 3,
+      "D": 16,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_12.25": {
+      "total": 24,
+      "V": 19,
+      "N": 3,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_12.25": {
+      "total": 42,
+      "V": 26,
+      "N": 12,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.25_3.5_2.0": {
+      "total": 19,
+      "V": 3,
+      "N": 6,
+      "D": 10,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_9.25": {
+      "total": 14,
+      "V": 12,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_17.5": {
+      "total": 21,
+      "V": 12,
+      "N": 8,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.25_2.75_2.25": {
+      "total": 53,
+      "V": 12,
+      "N": 17,
+      "D": 24,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_6.5": {
+      "total": 45,
+      "V": 27,
+      "N": 12,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.75_2.5_2.5": {
+      "total": 129,
+      "V": 30,
+      "N": 51,
+      "D": 48,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_11.0": {
+      "total": 34,
+      "V": 26,
+      "N": 7,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_10.5": {
+      "total": 54,
+      "V": 34,
+      "N": 17,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_10.75": {
+      "total": 43,
+      "V": 34,
+      "N": 6,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_7.0": {
+      "total": 78,
+      "V": 45,
+      "N": 19,
+      "D": 14,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_6.5": {
+      "total": 13,
+      "V": 9,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.75_3.25_2.0": {
+      "total": 17,
+      "V": 4,
+      "N": 6,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.75_3.0_2.0": {
+      "total": 56,
+      "V": 9,
+      "N": 22,
+      "D": 25,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.25_3.5_1.75": {
+      "total": 55,
+      "V": 7,
+      "N": 15,
+      "D": 33,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_7.0": {
+      "total": 16,
+      "V": 11,
+      "N": 5,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_16.75": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_9.5": {
+      "total": 13,
+      "V": 8,
+      "N": 3,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_6.25": {
+      "total": 32,
+      "V": 24,
+      "N": 3,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_7.75": {
+      "total": 105,
+      "V": 64,
+      "N": 31,
+      "D": 10,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_12.25": {
+      "total": 13,
+      "V": 9,
+      "N": 2,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_2.25_3.5": {
+      "total": 70,
+      "V": 26,
+      "N": 31,
+      "D": 13,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_7.5": {
+      "total": 18,
+      "V": 15,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.0_3.5_2.0": {
+      "total": 14,
+      "V": 4,
+      "N": 3,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_10.75": {
+      "total": 19,
+      "V": 13,
+      "N": 5,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_10.25": {
+      "total": 13,
+      "V": 9,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_9.5": {
+      "total": 25,
+      "V": 17,
+      "N": 5,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.0_3.5": {
+      "total": 10,
+      "V": 6,
+      "N": 2,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_4.5": {
+      "total": 34,
+      "V": 17,
+      "N": 9,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_6.5": {
+      "total": 38,
+      "V": 27,
+      "N": 7,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_17.5": {
+      "total": 16,
+      "V": 12,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.75_6.25": {
+      "total": 30,
+      "V": 17,
+      "N": 9,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.0_3.75_1.75": {
+      "total": 16,
+      "V": 5,
+      "N": 2,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_2.75_2.75": {
+      "total": 45,
+      "V": 19,
+      "N": 15,
+      "D": 11,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_5.75": {
+      "total": 82,
+      "V": 56,
+      "N": 17,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_11.75": {
+      "total": 16,
+      "V": 12,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_16.0": {
+      "total": 4,
+      "V": 3,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.75_14.0": {
+      "total": 18,
+      "V": 17,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_6.25": {
+      "total": 43,
+      "V": 23,
+      "N": 13,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_9.0": {
+      "total": 39,
+      "V": 28,
+      "N": 10,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_6.0": {
+      "total": 59,
+      "V": 32,
+      "N": 19,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_12.25": {
+      "total": 9,
+      "V": 5,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_6.25": {
+      "total": 20,
+      "V": 14,
+      "N": 3,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "6.25_3.0_1.75": {
+      "total": 38,
+      "V": 7,
+      "N": 11,
+      "D": 20,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_4.0_4.75": {
+      "total": 35,
+      "V": 17,
+      "N": 11,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_7.75": {
+      "total": 61,
+      "V": 38,
+      "N": 16,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.5_8.25": {
+      "total": 4,
+      "V": 2,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.75_3.5_2.0": {
+      "total": 13,
+      "V": 2,
+      "N": 4,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "7.25_3.5_1.5": {
+      "total": 21,
+      "V": 1,
+      "N": 4,
+      "D": 16,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_5.5": {
+      "total": 62,
+      "V": 37,
+      "N": 13,
+      "D": 12,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.75_19.25": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_9.25": {
+      "total": 36,
+      "V": 19,
+      "N": 11,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_8.5": {
+      "total": 7,
+      "V": 3,
+      "N": 2,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_6.25": {
+      "total": 18,
+      "V": 10,
+      "N": 5,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_15.5": {
+      "total": 5,
+      "V": 5,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.5_3.25_1.75": {
+      "total": 27,
+      "V": 6,
+      "N": 11,
+      "D": 10,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.5_3.25": {
+      "total": 42,
+      "V": 20,
+      "N": 9,
+      "D": 13,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_11.5": {
+      "total": 7,
+      "V": 7,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_9.5": {
+      "total": 54,
+      "V": 34,
+      "N": 9,
+      "D": 11,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_8.5": {
+      "total": 17,
+      "V": 10,
+      "N": 5,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_4.5_4.5": {
+      "total": 14,
+      "V": 6,
+      "N": 2,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_10.75": {
+      "total": 7,
+      "V": 5,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_7.5": {
+      "total": 33,
+      "V": 24,
+      "N": 4,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_8.25": {
+      "total": 26,
+      "V": 13,
+      "N": 8,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_6.5": {
+      "total": 8,
+      "V": 4,
+      "N": 2,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_5.25": {
+      "total": 16,
+      "V": 11,
+      "N": 4,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.0_2.75": {
+      "total": 45,
+      "V": 14,
+      "N": 12,
+      "D": 19,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_11.0": {
+      "total": 25,
+      "V": 20,
+      "N": 3,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_4.75": {
+      "total": 6,
+      "V": 2,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_14.75": {
+      "total": 28,
+      "V": 23,
+      "N": 4,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "6.25_3.25_1.75": {
+      "total": 4,
+      "V": 1,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.25_3.75_1.75": {
+      "total": 36,
+      "V": 5,
+      "N": 12,
+      "D": 19,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_8.0": {
+      "total": 31,
+      "V": 19,
+      "N": 6,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.25_3.0": {
+      "total": 44,
+      "V": 18,
+      "N": 13,
+      "D": 13,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_5.25": {
+      "total": 69,
+      "V": 35,
+      "N": 25,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_17.75": {
+      "total": 14,
+      "V": 9,
+      "N": 5,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.0_3.75_1.75": {
+      "total": 28,
+      "V": 5,
+      "N": 7,
+      "D": 16,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "7.5_3.5_1.5": {
+      "total": 30,
+      "V": 3,
+      "N": 6,
+      "D": 21,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_7.5": {
+      "total": 17,
+      "V": 14,
+      "N": 0,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_8.5": {
+      "total": 4,
+      "V": 3,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_12.25": {
+      "total": 16,
+      "V": 11,
+      "N": 2,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_7.75": {
+      "total": 85,
+      "V": 46,
+      "N": 24,
+      "D": 15,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_18.25": {
+      "total": 15,
+      "V": 13,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.5_6.25": {
+      "total": 5,
+      "V": 4,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_3.5_2.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_7.0": {
+      "total": 69,
+      "V": 47,
+      "N": 13,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.75_3.5": {
+      "total": 21,
+      "V": 12,
+      "N": 2,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_14.0": {
+      "total": 5,
+      "V": 3,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_8.75": {
+      "total": 13,
+      "V": 8,
+      "N": 3,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_10.0": {
+      "total": 26,
+      "V": 17,
+      "N": 7,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.75_16.5": {
+      "total": 7,
+      "V": 5,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_14.25": {
+      "total": 9,
+      "V": 5,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_11.25": {
+      "total": 29,
+      "V": 25,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_11.25": {
+      "total": 14,
+      "V": 9,
+      "N": 5,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_6.0": {
+      "total": 33,
+      "V": 22,
+      "N": 3,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_13.5": {
+      "total": 12,
+      "V": 10,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_7.75": {
+      "total": 24,
+      "V": 11,
+      "N": 9,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.75_3.75_1.5": {
+      "total": 14,
+      "V": 3,
+      "N": 5,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_12.25": {
+      "total": 7,
+      "V": 5,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_17.25": {
+      "total": 19,
+      "V": 15,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_17.0": {
+      "total": 13,
+      "V": 10,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_13.0": {
+      "total": 8,
+      "V": 7,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_9.75": {
+      "total": 15,
+      "V": 9,
+      "N": 5,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.75_6.75": {
+      "total": 29,
+      "V": 20,
+      "N": 8,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_18.25": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.0_12.25": {
+      "total": 13,
+      "V": 7,
+      "N": 6,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_19.75": {
+      "total": 14,
+      "V": 11,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_9.75": {
+      "total": 10,
+      "V": 6,
+      "N": 4,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_5.75": {
+      "total": 20,
+      "V": 11,
+      "N": 6,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_12.5": {
+      "total": 16,
+      "V": 12,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_9.25": {
+      "total": 25,
+      "V": 16,
+      "N": 8,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_8.5": {
+      "total": 48,
+      "V": 26,
+      "N": 13,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_3.5_2.25": {
+      "total": 12,
+      "V": 2,
+      "N": 5,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_13.25": {
+      "total": 7,
+      "V": 5,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "7.5_3.75_1.5": {
+      "total": 4,
+      "V": 1,
+      "N": 0,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_10.75": {
+      "total": 17,
+      "V": 16,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_4.25": {
+      "total": 39,
+      "V": 19,
+      "N": 14,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "6.25_4.75_1.5": {
+      "total": 21,
+      "V": 5,
+      "N": 6,
+      "D": 10,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_5.75": {
+      "total": 38,
+      "V": 28,
+      "N": 5,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_6.75": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_17.75": {
+      "total": 11,
+      "V": 9,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_19.0": {
+      "total": 11,
+      "V": 8,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_16.5": {
+      "total": 5,
+      "V": 4,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_19.5": {
+      "total": 4,
+      "V": 3,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_11.75": {
+      "total": 11,
+      "V": 10,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_11.75": {
+      "total": 16,
+      "V": 14,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_15.0": {
+      "total": 7,
+      "V": 6,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_18.5": {
+      "total": 11,
+      "V": 8,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "8.0_3.5_1.5": {
+      "total": 22,
+      "V": 4,
+      "N": 3,
+      "D": 15,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_9.75": {
+      "total": 33,
+      "V": 26,
+      "N": 5,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_17.0": {
+      "total": 13,
+      "V": 11,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_14.0": {
+      "total": 2,
+      "V": 1,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_17.75": {
+      "total": 12,
+      "V": 10,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.0_2.5_2.5": {
+      "total": 11,
+      "V": 0,
+      "N": 5,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.5_18.0": {
+      "total": 7,
+      "V": 5,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_12.0": {
+      "total": 9,
+      "V": 6,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_8.5": {
+      "total": 13,
+      "V": 5,
+      "N": 5,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_4.0_2.0": {
+      "total": 39,
+      "V": 11,
+      "N": 10,
+      "D": 18,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.0_5.5": {
+      "total": 23,
+      "V": 8,
+      "N": 9,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_14.75": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_7.25": {
+      "total": 32,
+      "V": 20,
+      "N": 8,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_10.25": {
+      "total": 28,
+      "V": 18,
+      "N": 8,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "6.5_4.75_1.5": {
+      "total": 3,
+      "V": 0,
+      "N": 0,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.5_8.0": {
+      "total": 18,
+      "V": 9,
+      "N": 8,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_18.5": {
+      "total": 10,
+      "V": 8,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_12.5": {
+      "total": 9,
+      "V": 6,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.25_6.25": {
+      "total": 34,
+      "V": 23,
+      "N": 6,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_9.5": {
+      "total": 18,
+      "V": 15,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_2.75_3.0": {
+      "total": 27,
+      "V": 10,
+      "N": 9,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_2.25_4.0": {
+      "total": 17,
+      "V": 3,
+      "N": 11,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.25_18.0": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_11.75": {
+      "total": 6,
+      "V": 3,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.5_3.75_2.75": {
+      "total": 21,
+      "V": 7,
+      "N": 3,
+      "D": 11,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_12.0": {
+      "total": 7,
+      "V": 6,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.75_2.75_2.0": {
+      "total": 35,
+      "V": 5,
+      "N": 7,
+      "D": 23,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_7.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_12.75": {
+      "total": 7,
+      "V": 7,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_4.0_2.0": {
+      "total": 47,
+      "V": 12,
+      "N": 13,
+      "D": 22,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_8.75": {
+      "total": 5,
+      "V": 4,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.25_3.25_1.75": {
+      "total": 3,
+      "V": 1,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_9.75": {
+      "total": 5,
+      "V": 2,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.75_3.75_1.75": {
+      "total": 16,
+      "V": 1,
+      "N": 7,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.75_3.0": {
+      "total": 11,
+      "V": 5,
+      "N": 3,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_11.0": {
+      "total": 5,
+      "V": 4,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_13.5": {
+      "total": 16,
+      "V": 13,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_10.0": {
+      "total": 15,
+      "V": 12,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_14.5": {
+      "total": 5,
+      "V": 3,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_14.0": {
+      "total": 10,
+      "V": 7,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.75_18.25": {
+      "total": 5,
+      "V": 5,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_10.25": {
+      "total": 31,
+      "V": 24,
+      "N": 5,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_7.75": {
+      "total": 25,
+      "V": 22,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.75_6.25": {
+      "total": 29,
+      "V": 15,
+      "N": 8,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "6.0_4.75_1.5": {
+      "total": 25,
+      "V": 3,
+      "N": 3,
+      "D": 19,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_11.25": {
+      "total": 24,
+      "V": 21,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_12.0": {
+      "total": 19,
+      "V": 14,
+      "N": 4,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_15.25": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_14.25": {
+      "total": 20,
+      "V": 17,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_10.0": {
+      "total": 7,
+      "V": 0,
+      "N": 4,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_4.5": {
+      "total": 26,
+      "V": 15,
+      "N": 3,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_17.5": {
+      "total": 9,
+      "V": 6,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_10.5": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_8.25": {
+      "total": 37,
+      "V": 24,
+      "N": 4,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_12.5": {
+      "total": 11,
+      "V": 6,
+      "N": 5,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_6.75": {
+      "total": 25,
+      "V": 12,
+      "N": 8,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_13.0": {
+      "total": 31,
+      "V": 18,
+      "N": 7,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_10.0": {
+      "total": 36,
+      "V": 25,
+      "N": 6,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_11.25": {
+      "total": 9,
+      "V": 8,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_12.75": {
+      "total": 4,
+      "V": 3,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_9.75": {
+      "total": 13,
+      "V": 10,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_2.5_2.75": {
+      "total": 24,
+      "V": 7,
+      "N": 10,
+      "D": 7,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_14.0": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_10.5": {
+      "total": 15,
+      "V": 8,
+      "N": 3,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.5_19.0": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.75_4.75_1.5": {
+      "total": 19,
+      "V": 2,
+      "N": 4,
+      "D": 13,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.0_12.5": {
+      "total": 6,
+      "V": 4,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.75_14.75": {
+      "total": 8,
+      "V": 7,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.75_3.0_2.0": {
+      "total": 17,
+      "V": 2,
+      "N": 3,
+      "D": 12,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_17.75": {
+      "total": 10,
+      "V": 9,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_8.25": {
+      "total": 9,
+      "V": 4,
+      "N": 4,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_11.25": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_14.0": {
+      "total": 10,
+      "V": 10,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_19.75": {
+      "total": 5,
+      "V": 4,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_14.5": {
+      "total": 11,
+      "V": 8,
+      "N": 0,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_8.75": {
+      "total": 2,
+      "V": 1,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_13.5": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_9.5": {
+      "total": 4,
+      "V": 0,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_11.25": {
+      "total": 14,
+      "V": 8,
+      "N": 5,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_17.75": {
+      "total": 13,
+      "V": 12,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.75_7.75": {
+      "total": 4,
+      "V": 0,
+      "N": 2,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_9.0": {
+      "total": 10,
+      "V": 6,
+      "N": 2,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_18.25": {
+      "total": 6,
+      "V": 4,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.25_18.5": {
+      "total": 3,
+      "V": 2,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_5.0": {
+      "total": 14,
+      "V": 8,
+      "N": 2,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_13.25": {
+      "total": 7,
+      "V": 6,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_13.5": {
+      "total": 14,
+      "V": 10,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_4.0_3.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_3.75_2.0": {
+      "total": 19,
+      "V": 5,
+      "N": 6,
+      "D": 8,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.0_4.0_1.75": {
+      "total": 2,
+      "V": 0,
+      "N": 0,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_10.25": {
+      "total": 10,
+      "V": 7,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_15.0": {
+      "total": 9,
+      "V": 4,
+      "N": 4,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_6.25": {
+      "total": 15,
+      "V": 10,
+      "N": 3,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_18.75": {
+      "total": 18,
+      "V": 14,
+      "N": 4,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_6.5": {
+      "total": 42,
+      "V": 27,
+      "N": 9,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.25_4.75": {
+      "total": 34,
+      "V": 20,
+      "N": 9,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.75_14.25": {
+      "total": 14,
+      "V": 11,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.75_4.0": {
+      "total": 23,
+      "V": 10,
+      "N": 9,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_10.5": {
+      "total": 20,
+      "V": 16,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_3.75_4.0": {
+      "total": 13,
+      "V": 7,
+      "N": 5,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_13.25": {
+      "total": 20,
+      "V": 13,
+      "N": 6,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_12.0": {
+      "total": 22,
+      "V": 18,
+      "N": 4,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.0_7.75": {
+      "total": 9,
+      "V": 5,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_7.5": {
+      "total": 30,
+      "V": 18,
+      "N": 12,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_17.5": {
+      "total": 12,
+      "V": 9,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_11.5": {
+      "total": 7,
+      "V": 4,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_15.25": {
+      "total": 4,
+      "V": 3,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_5.25": {
+      "total": 33,
+      "V": 23,
+      "N": 4,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_17.25": {
+      "total": 5,
+      "V": 2,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_10.5": {
+      "total": 25,
+      "V": 23,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_11.25": {
+      "total": 8,
+      "V": 5,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_11.5": {
+      "total": 10,
+      "V": 5,
+      "N": 4,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.5_9.0": {
+      "total": 2,
+      "V": 1,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_13.0": {
+      "total": 8,
+      "V": 6,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.25_6.0": {
+      "total": 12,
+      "V": 10,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_19.0": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.25_3.25_1.75": {
+      "total": 5,
+      "V": 1,
+      "N": 2,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_13.75": {
+      "total": 11,
+      "V": 8,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_17.0": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.25_2.5_2.25": {
+      "total": 3,
+      "V": 2,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_10.25": {
+      "total": 14,
+      "V": 9,
+      "N": 4,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_6.75": {
+      "total": 24,
+      "V": 11,
+      "N": 9,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.25_18.25": {
+      "total": 5,
+      "V": 5,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_16.5": {
+      "total": 3,
+      "V": 1,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_16.5": {
+      "total": 7,
+      "V": 7,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.75_14.5": {
+      "total": 8,
+      "V": 7,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_17.75": {
+      "total": 5,
+      "V": 5,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.5_17.75": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_8.25": {
+      "total": 13,
+      "V": 8,
+      "N": 4,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_11.0": {
+      "total": 6,
+      "V": 6,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_13.0": {
+      "total": 9,
+      "V": 8,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_9.25": {
+      "total": 17,
+      "V": 12,
+      "N": 1,
+      "D": 4,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_2.25_3.75": {
+      "total": 7,
+      "V": 4,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_4.0_3.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.5_2.5_2.75": {
+      "total": 6,
+      "V": 0,
+      "N": 4,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_2.5_3.25": {
+      "total": 12,
+      "V": 6,
+      "N": 5,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_18.25": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_6.0": {
+      "total": 7,
+      "V": 4,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_11.25": {
+      "total": 14,
+      "V": 11,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_13.5": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_11.0": {
+      "total": 10,
+      "V": 7,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_11.5": {
+      "total": 21,
+      "V": 15,
+      "N": 5,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_8.75": {
+      "total": 15,
+      "V": 10,
+      "N": 2,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_14.25": {
+      "total": 5,
+      "V": 3,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.75_3.0_1.75": {
+      "total": 5,
+      "V": 2,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_15.25": {
+      "total": 14,
+      "V": 11,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_16.25": {
+      "total": 6,
+      "V": 4,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_18.0": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_10.75": {
+      "total": 3,
+      "V": 2,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_12.0": {
+      "total": 27,
+      "V": 23,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_19.0": {
+      "total": 4,
+      "V": 3,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_13.25": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_16.75": {
+      "total": 5,
+      "V": 4,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_17.0": {
+      "total": 6,
+      "V": 4,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.75_19.0": {
+      "total": 5,
+      "V": 4,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_9.25": {
+      "total": 5,
+      "V": 3,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_14.5": {
+      "total": 7,
+      "V": 6,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.5_4.75_1.5": {
+      "total": 4,
+      "V": 3,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.75_5.75": {
+      "total": 16,
+      "V": 9,
+      "N": 4,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_4.5_4.25": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_19.0": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_8.0": {
+      "total": 4,
+      "V": 3,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_12.5": {
+      "total": 26,
+      "V": 21,
+      "N": 5,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_15.25": {
+      "total": 10,
+      "V": 9,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_19.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.5_3.5_1.75": {
+      "total": 20,
+      "V": 4,
+      "N": 3,
+      "D": 13,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_12.25": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "6.5_3.0_1.75": {
+      "total": 14,
+      "V": 3,
+      "N": 2,
+      "D": 9,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_16.75": {
+      "total": 9,
+      "V": 7,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_17.5": {
+      "total": 10,
+      "V": 9,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_19.75": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_14.25": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.0_12.0": {
+      "total": 6,
+      "V": 4,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_14.5": {
+      "total": 8,
+      "V": 6,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_14.25": {
+      "total": 11,
+      "V": 8,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.75_3.25": {
+      "total": 14,
+      "V": 5,
+      "N": 4,
+      "D": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_13.0": {
+      "total": 11,
+      "V": 8,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.75_17.25": {
+      "total": 2,
+      "V": 1,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_14.5": {
+      "total": 13,
+      "V": 12,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_16.75": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_15.5": {
+      "total": 8,
+      "V": 5,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_13.5": {
+      "total": 5,
+      "V": 3,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_8.0_19.5": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_12.0": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.25_7.25": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_17.25": {
+      "total": 10,
+      "V": 8,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_2.5_2.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_12.5": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_11.75": {
+      "total": 9,
+      "V": 5,
+      "N": 4,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_8.5": {
+      "total": 3,
+      "V": 2,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.5_17.5": {
+      "total": 7,
+      "V": 3,
+      "N": 2,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_4.0_5.25": {
+      "total": 7,
+      "V": 5,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_15.75": {
+      "total": 2,
+      "V": 1,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_9.25": {
+      "total": 5,
+      "V": 4,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.0_7.25": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_16.75": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_15.25": {
+      "total": 10,
+      "V": 9,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_11.5": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_14.75": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_17.0": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_13.75": {
+      "total": 8,
+      "V": 6,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.5_3.0_2.5": {
+      "total": 6,
+      "V": 1,
+      "N": 2,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.25_4.5_1.5": {
+      "total": 12,
+      "V": 5,
+      "N": 1,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_8.25": {
+      "total": 2,
+      "V": 1,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.25_17.25": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.75_16.75": {
+      "total": 7,
+      "V": 5,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_2.5_7.25": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_5.25": {
+      "total": 2,
+      "V": 1,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_19.5": {
+      "total": 17,
+      "V": 14,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_19.5": {
+      "total": 2,
+      "V": 1,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_16.25": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_10.25": {
+      "total": 8,
+      "V": 4,
+      "N": 1,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_8.75": {
+      "total": 2,
+      "V": 1,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_16.5": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_11.5": {
+      "total": 3,
+      "V": 1,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_9.0": {
+      "total": 4,
+      "V": 3,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_8.5": {
+      "total": 2,
+      "V": 1,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_19.25": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_15.75": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_17.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_15.25": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.5_18.5": {
+      "total": 5,
+      "V": 5,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.75_19.5": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_10.25": {
+      "total": 11,
+      "V": 7,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_2.75_4.75": {
+      "total": 8,
+      "V": 5,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.25_6.5": {
+      "total": 11,
+      "V": 5,
+      "N": 3,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.0_7.5": {
+      "total": 4,
+      "V": 3,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "4.5_2.75_2.25": {
+      "total": 5,
+      "V": 3,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.75_15.0": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_16.25": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_18.0": {
+      "total": 7,
+      "V": 6,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.25_16.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_14.75": {
+      "total": 11,
+      "V": 6,
+      "N": 3,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_4.75": {
+      "total": 1,
+      "V": 0,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_3.75_2.25": {
+      "total": 7,
+      "V": 3,
+      "N": 1,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_19.0": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_17.0": {
+      "total": 11,
+      "V": 8,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_7.75": {
+      "total": 14,
+      "V": 10,
+      "N": 3,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_5.5": {
+      "total": 2,
+      "V": 1,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.25_17.75": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_15.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.75_17.0": {
+      "total": 2,
+      "V": 1,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_8.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_14.75": {
+      "total": 6,
+      "V": 5,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.75_3.5_1.75": {
+      "total": 1,
+      "V": 0,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_6.75": {
+      "total": 2,
+      "V": 0,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_18.25": {
+      "total": 1,
+      "V": 0,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.5_6.75": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_8.75": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_10.5": {
+      "total": 6,
+      "V": 5,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_13.25": {
+      "total": 13,
+      "V": 10,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_18.75": {
+      "total": 5,
+      "V": 3,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "8.25_3.5_1.5": {
+      "total": 6,
+      "V": 1,
+      "N": 2,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_8.0_19.25": {
+      "total": 5,
+      "V": 4,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_11.25": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "7.0_3.5_1.5": {
+      "total": 3,
+      "V": 0,
+      "N": 1,
+      "D": 2,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_16.75": {
+      "total": 7,
+      "V": 5,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_3.25_3.75": {
+      "total": 4,
+      "V": 3,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_19.0": {
+      "total": 4,
+      "V": 2,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "8.0_3.75_1.5": {
+      "total": 9,
+      "V": 0,
+      "N": 3,
+      "D": 6,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.75_18.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_18.75": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.75_3.5_2.25": {
+      "total": 4,
+      "V": 2,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.5_6.75": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.5_9.0": {
+      "total": 7,
+      "V": 6,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_18.25": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_11.0": {
+      "total": 12,
+      "V": 9,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_11.5": {
+      "total": 6,
+      "V": 5,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_11.75": {
+      "total": 5,
+      "V": 5,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_19.25": {
+      "total": 8,
+      "V": 8,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.0_10.25": {
+      "total": 11,
+      "V": 8,
+      "N": 3,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_16.0": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.0_6.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_16.0": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.75_13.75": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_19.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_15.75": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_17.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_10.0": {
+      "total": 5,
+      "V": 3,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_2.5_2.75": {
+      "total": 3,
+      "V": 1,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_9.75": {
+      "total": 7,
+      "V": 5,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_18.0": {
+      "total": 6,
+      "V": 4,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_13.75": {
+      "total": 4,
+      "V": 3,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_4.0_3.5": {
+      "total": 2,
+      "V": 1,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_12.5": {
+      "total": 2,
+      "V": 1,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_17.25": {
+      "total": 4,
+      "V": 4,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.75_3.25_2.25": {
+      "total": 3,
+      "V": 0,
+      "N": 2,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.75_18.5": {
+      "total": 6,
+      "V": 5,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_8.0_20.0": {
+      "total": 2,
+      "V": 1,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "8.5_3.75_1.5": {
+      "total": 3,
+      "V": 0,
+      "N": 0,
+      "D": 3,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_8.25": {
+      "total": 6,
+      "V": 6,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_16.75": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_19.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_19.5": {
+      "total": 3,
+      "V": 2,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.0_2.5_8.0": {
+      "total": 2,
+      "V": 1,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.25_6.75": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_18.5": {
+      "total": 4,
+      "V": 3,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_11.25": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_18.75": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_9.0": {
+      "total": 4,
+      "V": 3,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.5_16.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_15.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_9.0": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_14.75": {
+      "total": 2,
+      "V": 1,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_8.0_19.0": {
+      "total": 2,
+      "V": 1,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_8.25": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_10.0": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.25_16.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_8.25": {
+      "total": 3,
+      "V": 2,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_13.5": {
+      "total": 2,
+      "V": 1,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.25_12.0": {
+      "total": 2,
+      "V": 0,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_4.25_4.5": {
+      "total": 3,
+      "V": 3,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.25_18.75": {
+      "total": 2,
+      "V": 1,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_8.0": {
+      "total": 2,
+      "V": 1,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_15.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_13.25": {
+      "total": 2,
+      "V": 0,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_20.0": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_12.25": {
+      "total": 4,
+      "V": 2,
+      "N": 2,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_19.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_15.0": {
+      "total": 5,
+      "V": 4,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_8.0_18.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_18.5": {
+      "total": 2,
+      "V": 1,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_13.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.25_12.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_15.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "6.0_3.75_1.5": {
+      "total": 1,
+      "V": 0,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_18.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_16.25": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_7.75": {
+      "total": 1,
+      "V": 0,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.0_16.5": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_20.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "6.5_3.25_1.75": {
+      "total": 3,
+      "V": 1,
+      "N": 1,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.25_8.75": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.75_11.75": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.5_17.25": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_18.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_2.5_5.25": {
+      "total": 1,
+      "V": 0,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "2.25_4.0_2.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_17.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_5.25_7.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.25_15.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_4.75_5.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_17.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.0_13.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_4.75_18.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.5_18.75": {
+      "total": 1,
+      "V": 0,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_13.25": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_15.0": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.5_3.75_2.0": {
+      "total": 1,
+      "V": 0,
+      "N": 0,
+      "D": 1,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_16.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_13.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.0_9.0": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "5.25_2.75_2.0": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_4.25_5.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_16.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_7.25_17.0": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.5_3.5_9.5": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.25_8.0": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.25_2.25_3.0": {
+      "total": 1,
+      "V": 0,
+      "N": 1,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.5_18.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_18.75": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.25_19.75": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.75_3.0_4.75": {
+      "total": 2,
+      "V": 2,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_6.5_14.25": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "1.25_5.75_20.0": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    },
+    "3.0_2.75_2.5": {
+      "total": 1,
+      "V": 1,
+      "N": 0,
+      "D": 0,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0
+    }
+  },
+  "outcome_stats": {
+    "V": {
+      "total": 0,
+      "correct": 0,
+      "profit": 0,
+      "by_odds_range": {
+        "ultra_low": {
+          "total": 5906,
+          "wins": 4207,
+          "profit": 1384200.0
+        },
+        "medium_high": {
+          "total": 3154,
+          "wins": 849,
+          "profit": 2054500.0
+        },
+        "low": {
+          "total": 8863,
+          "wins": 4879,
+          "profit": 3659050.0
+        },
+        "medium_low": {
+          "total": 7905,
+          "wins": 3471,
+          "profit": 4112050.0
+        },
+        "medium": {
+          "total": 3700,
+          "wins": 1336,
+          "profit": 2284310.0
+        },
+        "high": {
+          "total": 1545,
+          "wins": 362,
+          "profit": 1234470.0
+        },
+        "very_high": {
+          "total": 775,
+          "wins": 127,
+          "profit": 616960.0
+        }
+      }
+    },
+    "N": {
+      "total": 0,
+      "correct": 0,
+      "profit": 0,
+      "by_odds_range": {
+        "high": {
+          "total": 3898,
+          "wins": 819,
+          "profit": 2819050.0
+        },
+        "medium_high": {
+          "total": 15785,
+          "wins": 4399,
+          "profit": 10291110.0
+        },
+        "medium": {
+          "total": 8932,
+          "wins": 2983,
+          "profit": 5380970.0
+        },
+        "very_high": {
+          "total": 2519,
+          "wins": 442,
+          "profit": 2033760.0
+        },
+        "medium_low": {
+          "total": 714,
+          "wins": 295,
+          "profit": 409110.0
+        }
+      }
+    },
+    "D": {
+      "total": 0,
+      "correct": 0,
+      "profit": 0,
+      "by_odds_range": {
+        "very_high": {
+          "total": 12072,
+          "wins": 1466,
+          "profit": 9347360.0
+        },
+        "medium_low": {
+          "total": 3195,
+          "wins": 1336,
+          "profit": 1675720.0
+        },
+        "medium_high": {
+          "total": 6483,
+          "wins": 1696,
+          "profit": 4178100.0
+        },
+        "medium": {
+          "total": 3476,
+          "wins": 1153,
+          "profit": 2012470.0
+        },
+        "low": {
+          "total": 1885,
+          "wins": 1005,
+          "profit": 766090.0
+        },
+        "high": {
+          "total": 4639,
+          "wins": 958,
+          "profit": 3356280.0
+        },
+        "ultra_low": {
+          "total": 98,
+          "wins": 65,
+          "profit": 30930.0
+        }
+      }
+    }
+  },
+  "config_stats": {
+    "clear_favorite": {
+      "total": 11751,
+      "favorite_wins": 7644,
+      "upsets": 4107
+    },
+    "moderate_favorite": {
+      "total": 16101,
+      "favorite_wins": 7319,
+      "upsets": 8782
+    },
+    "balanced": {
+      "total": 3996,
+      "home_wins": 1393,
+      "draws": 1345,
+      "away_wins": 1258
+    }
+  },
+  "total_matches": 31848,
+  "best_configs": [
+    {
+      "pattern_id": "1.25_5.5_14.0",
+      "outcome": "V",
+      "win_rate": 1.0,
+      "total_matches": 10,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_5.0_18.25",
+      "outcome": "V",
+      "win_rate": 0.9473684210526315,
+      "total_matches": 19,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_6.75_14.0",
+      "outcome": "V",
+      "win_rate": 0.9444444444444444,
+      "total_matches": 18,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_5.25_10.75",
+      "outcome": "V",
+      "win_rate": 0.9411764705882353,
+      "total_matches": 17,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_5.5_17.75",
+      "outcome": "V",
+      "win_rate": 0.9230769230769231,
+      "total_matches": 13,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_5.25_14.5",
+      "outcome": "V",
+      "win_rate": 0.9230769230769231,
+      "total_matches": 13,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_4.75_10.5",
+      "outcome": "V",
+      "win_rate": 0.92,
+      "total_matches": 25,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_5.75_11.75",
+      "outcome": "V",
+      "win_rate": 0.9090909090909091,
+      "total_matches": 11,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_5.25_11.75",
+      "outcome": "V",
+      "win_rate": 0.9090909090909091,
+      "total_matches": 11,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.5_4.5_7.75",
+      "outcome": "V",
+      "win_rate": 0.88,
+      "total_matches": 25,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_6.0_12.75",
+      "outcome": "V",
+      "win_rate": 0.875,
+      "total_matches": 24,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_4.25_11.75",
+      "outcome": "V",
+      "win_rate": 0.875,
+      "total_matches": 16,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_5.25_11.25",
+      "outcome": "V",
+      "win_rate": 0.875,
+      "total_matches": 24,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_5.75_18.25",
+      "outcome": "V",
+      "win_rate": 0.8666666666666667,
+      "total_matches": 15,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_4.75_11.25",
+      "outcome": "V",
+      "win_rate": 0.8620689655172413,
+      "total_matches": 29,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.5_3.75_10.75",
+      "outcome": "V",
+      "win_rate": 0.8571428571428571,
+      "total_matches": 21,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_4.5_12.0",
+      "outcome": "V",
+      "win_rate": 0.8571428571428571,
+      "total_matches": 21,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_5.0_9.25",
+      "outcome": "V",
+      "win_rate": 0.8571428571428571,
+      "total_matches": 14,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_5.75_12.0",
+      "outcome": "V",
+      "win_rate": 0.8518518518518519,
+      "total_matches": 27,
+      "confidence": 1.0
+    },
+    {
+      "pattern_id": "1.25_5.0_11.75",
+      "outcome": "V",
+      "win_rate": 0.85,
+      "total_matches": 20,
+      "confidence": 1.0
+    }
+  ],
+  "traps": [
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.25_3.0_2.25",
+      "max_win_rate": 0.43125,
+      "description": "Pattern tr\u00e8s incertain: max 43.1%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_3.0_3.25",
+      "max_win_rate": 0.3620689655172414,
+      "description": "Pattern tr\u00e8s incertain: max 36.2%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_3.75_3.0",
+      "max_win_rate": 0.38372093023255816,
+      "description": "Pattern tr\u00e8s incertain: max 38.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_2.75_3.75",
+      "max_win_rate": 0.42657342657342656,
+      "description": "Pattern tr\u00e8s incertain: max 42.7%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.75_2.75_3.0",
+      "max_win_rate": 0.35782747603833864,
+      "description": "Pattern tr\u00e8s incertain: max 35.8%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_3.5_2.75",
+      "max_win_rate": 0.3923444976076555,
+      "description": "Pattern tr\u00e8s incertain: max 39.2%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_3.25_2.75",
+      "max_win_rate": 0.38,
+      "description": "Pattern tr\u00e8s incertain: max 38.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.0_3.0_4.25",
+      "max_win_rate": 0.432,
+      "description": "Pattern tr\u00e8s incertain: max 43.2%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.75_3.0_3.0",
+      "max_win_rate": 0.42,
+      "description": "Pattern tr\u00e8s incertain: max 42.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_2.75_4.0",
+      "max_win_rate": 0.4393939393939394,
+      "description": "Pattern tr\u00e8s incertain: max 43.9%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_3.0_3.5",
+      "max_win_rate": 0.4400749063670412,
+      "description": "Pattern tr\u00e8s incertain: max 44.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.5_3.0_2.25",
+      "max_win_rate": 0.41297935103244837,
+      "description": "Pattern tr\u00e8s incertain: max 41.3%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.0_2.5_3.0",
+      "max_win_rate": 0.4140127388535032,
+      "description": "Pattern tr\u00e8s incertain: max 41.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.75_3.25_2.5",
+      "max_win_rate": 0.3523809523809524,
+      "description": "Pattern tr\u00e8s incertain: max 35.2%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_3.25_3.5",
+      "max_win_rate": 0.36908517350157727,
+      "description": "Pattern tr\u00e8s incertain: max 36.9%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.25_3.25_2.25",
+      "max_win_rate": 0.39080459770114945,
+      "description": "Pattern tr\u00e8s incertain: max 39.1%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.75_3.0_2.75",
+      "max_win_rate": 0.34305317324185247,
+      "description": "Pattern tr\u00e8s incertain: max 34.3%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.0_2.75_2.75",
+      "max_win_rate": 0.35121951219512193,
+      "description": "Pattern tr\u00e8s incertain: max 35.1%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_3.25_3.0",
+      "max_win_rate": 0.4110169491525424,
+      "description": "Pattern tr\u00e8s incertain: max 41.1%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.0_3.5_4.0",
+      "max_win_rate": 0.4358974358974359,
+      "description": "Pattern tr\u00e8s incertain: max 43.6%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "4.0_3.0_2.0",
+      "max_win_rate": 0.40106951871657753,
+      "description": "Pattern tr\u00e8s incertain: max 40.1%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_2.75_3.5",
+      "max_win_rate": 0.4055299539170507,
+      "description": "Pattern tr\u00e8s incertain: max 40.6%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_2.75_3.25",
+      "max_win_rate": 0.36809815950920244,
+      "description": "Pattern tr\u00e8s incertain: max 36.8%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.5_2.75_2.5",
+      "max_win_rate": 0.3951219512195122,
+      "description": "Pattern tr\u00e8s incertain: max 39.5%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_3.0_3.0",
+      "max_win_rate": 0.4146341463414634,
+      "description": "Pattern tr\u00e8s incertain: max 41.5%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.0_3.0_3.75",
+      "max_win_rate": 0.3835616438356164,
+      "description": "Pattern tr\u00e8s incertain: max 38.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "4.5_3.25_2.0",
+      "max_win_rate": 0.4336283185840708,
+      "description": "Pattern tr\u00e8s incertain: max 43.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.0_3.0_2.75",
+      "max_win_rate": 0.34615384615384615,
+      "description": "Pattern tr\u00e8s incertain: max 34.6%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_3.5_3.25",
+      "max_win_rate": 0.3939393939393939,
+      "description": "Pattern tr\u00e8s incertain: max 39.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_2.5_4.5",
+      "max_win_rate": 0.4339622641509434,
+      "description": "Pattern tr\u00e8s incertain: max 43.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "4.25_3.0_2.0",
+      "max_win_rate": 0.4393939393939394,
+      "description": "Pattern tr\u00e8s incertain: max 43.9%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.75_3.5_2.5",
+      "max_win_rate": 0.4010989010989011,
+      "description": "Pattern tr\u00e8s incertain: max 40.1%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_3.0_3.75",
+      "max_win_rate": 0.4441747572815534,
+      "description": "Pattern tr\u00e8s incertain: max 44.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_2.5_4.0",
+      "max_win_rate": 0.4444444444444444,
+      "description": "Pattern tr\u00e8s incertain: max 44.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.25_3.0_2.5",
+      "max_win_rate": 0.4046242774566474,
+      "description": "Pattern tr\u00e8s incertain: max 40.5%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_3.0_3.25",
+      "max_win_rate": 0.3870967741935484,
+      "description": "Pattern tr\u00e8s incertain: max 38.7%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.75_2.5_3.5",
+      "max_win_rate": 0.43333333333333335,
+      "description": "Pattern tr\u00e8s incertain: max 43.3%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.0_3.0_2.5",
+      "max_win_rate": 0.38613861386138615,
+      "description": "Pattern tr\u00e8s incertain: max 38.6%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.0_3.5_2.25",
+      "max_win_rate": 0.44155844155844154,
+      "description": "Pattern tr\u00e8s incertain: max 44.2%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.75_3.0_2.25",
+      "max_win_rate": 0.43386243386243384,
+      "description": "Pattern tr\u00e8s incertain: max 43.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "4.0_2.5_2.25",
+      "max_win_rate": 0.3684210526315789,
+      "description": "Pattern tr\u00e8s incertain: max 36.8%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "4.5_3.5_1.75",
+      "max_win_rate": 0.44680851063829785,
+      "description": "Pattern tr\u00e8s incertain: max 44.7%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "4.0_3.25_2.0",
+      "max_win_rate": 0.4098360655737705,
+      "description": "Pattern tr\u00e8s incertain: max 41.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.25_2.75_2.5",
+      "max_win_rate": 0.36,
+      "description": "Pattern tr\u00e8s incertain: max 36.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "4.0_2.75_2.25",
+      "max_win_rate": 0.43478260869565216,
+      "description": "Pattern tr\u00e8s incertain: max 43.5%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.0_2.25_3.25",
+      "max_win_rate": 0.4411764705882353,
+      "description": "Pattern tr\u00e8s incertain: max 44.1%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_3.5_2.5",
+      "max_win_rate": 0.3870967741935484,
+      "description": "Pattern tr\u00e8s incertain: max 38.7%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "1.75_2.5_7.75",
+      "max_win_rate": 0.375,
+      "description": "Pattern tr\u00e8s incertain: max 37.5%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_3.75_2.5",
+      "max_win_rate": 0.427536231884058,
+      "description": "Pattern tr\u00e8s incertain: max 42.8%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.0_2.75_4.25",
+      "max_win_rate": 0.43333333333333335,
+      "description": "Pattern tr\u00e8s incertain: max 43.3%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.25_2.75_2.75",
+      "max_win_rate": 0.35,
+      "description": "Pattern tr\u00e8s incertain: max 35.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_3.5_3.0",
+      "max_win_rate": 0.3811188811188811,
+      "description": "Pattern tr\u00e8s incertain: max 38.1%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.0_2.5_5.0",
+      "max_win_rate": 0.39655172413793105,
+      "description": "Pattern tr\u00e8s incertain: max 39.7%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.0_2.75_3.0",
+      "max_win_rate": 0.4,
+      "description": "Pattern tr\u00e8s incertain: max 40.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "1.75_3.25_4.5",
+      "max_win_rate": 0.4,
+      "description": "Pattern tr\u00e8s incertain: max 40.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.75_3.25_2.75",
+      "max_win_rate": 0.38686131386861317,
+      "description": "Pattern tr\u00e8s incertain: max 38.7%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_2.75_4.5",
+      "max_win_rate": 0.37254901960784315,
+      "description": "Pattern tr\u00e8s incertain: max 37.3%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_3.5_2.75",
+      "max_win_rate": 0.4074074074074074,
+      "description": "Pattern tr\u00e8s incertain: max 40.7%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.75_2.5_3.25",
+      "max_win_rate": 0.37362637362637363,
+      "description": "Pattern tr\u00e8s incertain: max 37.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.0_4.0_2.25",
+      "max_win_rate": 0.4444444444444444,
+      "description": "Pattern tr\u00e8s incertain: max 44.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.0_3.25_2.5",
+      "max_win_rate": 0.4017094017094017,
+      "description": "Pattern tr\u00e8s incertain: max 40.2%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.75_3.25_2.0",
+      "max_win_rate": 0.42105263157894735,
+      "description": "Pattern tr\u00e8s incertain: max 42.1%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "5.5_2.75_2.0",
+      "max_win_rate": 0.375,
+      "description": "Pattern tr\u00e8s incertain: max 37.5%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.0_3.75_3.25",
+      "max_win_rate": 0.416,
+      "description": "Pattern tr\u00e8s incertain: max 41.6%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.75_2.75_3.25",
+      "max_win_rate": 0.3584905660377358,
+      "description": "Pattern tr\u00e8s incertain: max 35.8%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.25_2.5_3.0",
+      "max_win_rate": 0.4057971014492754,
+      "description": "Pattern tr\u00e8s incertain: max 40.6%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.75_3.75_2.5",
+      "max_win_rate": 0.36363636363636365,
+      "description": "Pattern tr\u00e8s incertain: max 36.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.0_2.5_7.25",
+      "max_win_rate": 0.42424242424242425,
+      "description": "Pattern tr\u00e8s incertain: max 42.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.25_2.25_3.25",
+      "max_win_rate": 0.3333333333333333,
+      "description": "Pattern tr\u00e8s incertain: max 33.3%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_2.5_5.0",
+      "max_win_rate": 0.41509433962264153,
+      "description": "Pattern tr\u00e8s incertain: max 41.5%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.75_2.5_2.5",
+      "max_win_rate": 0.3953488372093023,
+      "description": "Pattern tr\u00e8s incertain: max 39.5%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "4.75_3.25_2.0",
+      "max_win_rate": 0.4117647058823529,
+      "description": "Pattern tr\u00e8s incertain: max 41.2%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.75_3.0_2.0",
+      "max_win_rate": 0.44642857142857145,
+      "description": "Pattern tr\u00e8s incertain: max 44.6%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.0_2.25_3.5",
+      "max_win_rate": 0.44285714285714284,
+      "description": "Pattern tr\u00e8s incertain: max 44.3%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.75_2.75_2.75",
+      "max_win_rate": 0.4222222222222222,
+      "description": "Pattern tr\u00e8s incertain: max 42.2%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "1.5_4.25_8.5",
+      "max_win_rate": 0.42857142857142855,
+      "description": "Pattern tr\u00e8s incertain: max 42.9%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "4.5_3.25_1.75",
+      "max_win_rate": 0.4074074074074074,
+      "description": "Pattern tr\u00e8s incertain: max 40.7%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "1.75_4.5_4.5",
+      "max_win_rate": 0.42857142857142855,
+      "description": "Pattern tr\u00e8s incertain: max 42.9%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_3.0_2.75",
+      "max_win_rate": 0.4222222222222222,
+      "description": "Pattern tr\u00e8s incertain: max 42.2%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_3.25_3.0",
+      "max_win_rate": 0.4090909090909091,
+      "description": "Pattern tr\u00e8s incertain: max 40.9%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "5.75_3.75_1.5",
+      "max_win_rate": 0.42857142857142855,
+      "description": "Pattern tr\u00e8s incertain: max 42.9%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.25_3.5_2.25",
+      "max_win_rate": 0.4166666666666667,
+      "description": "Pattern tr\u00e8s incertain: max 41.7%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "1.5_3.5_8.5",
+      "max_win_rate": 0.38461538461538464,
+      "description": "Pattern tr\u00e8s incertain: max 38.5%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.0_3.0_5.5",
+      "max_win_rate": 0.391304347826087,
+      "description": "Pattern tr\u00e8s incertain: max 39.1%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.5_2.75_3.0",
+      "max_win_rate": 0.37037037037037035,
+      "description": "Pattern tr\u00e8s incertain: max 37.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "1.25_4.5_9.75",
+      "max_win_rate": 0.4,
+      "description": "Pattern tr\u00e8s incertain: max 40.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.25_2.5_2.75",
+      "max_win_rate": 0.4166666666666667,
+      "description": "Pattern tr\u00e8s incertain: max 41.7%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "1.25_5.5_8.25",
+      "max_win_rate": 0.4444444444444444,
+      "description": "Pattern tr\u00e8s incertain: max 44.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.0_3.75_2.0",
+      "max_win_rate": 0.42105263157894735,
+      "description": "Pattern tr\u00e8s incertain: max 42.1%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "1.25_5.75_15.0",
+      "max_win_rate": 0.4444444444444444,
+      "description": "Pattern tr\u00e8s incertain: max 44.4%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "1.75_3.75_4.0",
+      "max_win_rate": 0.43478260869565216,
+      "description": "Pattern tr\u00e8s incertain: max 43.5%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "1.25_4.75_17.25",
+      "max_win_rate": 0.4,
+      "description": "Pattern tr\u00e8s incertain: max 40.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "5.25_3.25_1.75",
+      "max_win_rate": 0.4,
+      "description": "Pattern tr\u00e8s incertain: max 40.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "5.75_3.0_1.75",
+      "max_win_rate": 0.4,
+      "description": "Pattern tr\u00e8s incertain: max 40.0%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "2.25_3.75_3.25",
+      "max_win_rate": 0.35714285714285715,
+      "description": "Pattern tr\u00e8s incertain: max 35.7%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "1.25_7.5_17.5",
+      "max_win_rate": 0.42857142857142855,
+      "description": "Pattern tr\u00e8s incertain: max 42.9%"
+    },
+    {
+      "type": "uncertain_pattern",
+      "pattern_id": "3.25_3.75_2.25",
+      "max_win_rate": 0.42857142857142855,
+      "description": "Pattern tr\u00e8s incertain: max 42.9%"
+    }
+  ]
+}

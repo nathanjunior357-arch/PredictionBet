@@ -1,0 +1,74 @@
+{
+  "is_trained": true,
+  "trap_stats_by_odds": {
+    "2.0-3.0": {
+      "total": 15620,
+      "traps": 9419,
+      "correct": 6201
+    },
+    "3.0-4.0": {
+      "total": 2433,
+      "traps": 1709,
+      "correct": 724
+    },
+    "4.0-5.0": {
+      "total": 1075,
+      "traps": 830,
+      "correct": 245
+    },
+    "5.0+": {
+      "total": 287,
+      "traps": 247,
+      "correct": 40
+    },
+    "<2.0": {
+      "total": 15487,
+      "traps": 5894,
+      "correct": 9593
+    }
+  },
+  "trap_stats_by_result": {
+    "V": {
+      "total": 21665,
+      "traps": "9741"
+    },
+    "N": {
+      "total": 6745,
+      "traps": "4564"
+    },
+    "D": {
+      "total": 6492,
+      "traps": "3794"
+    }
+  },
+  "trap_stats_by_confidence": {
+    "<0.35": {
+      "total": 11485,
+      "traps": "6883"
+    },
+    "0.35-0.50": {
+      "total": 20327,
+      "traps": "10264"
+    },
+    "0.50-0.65": {
+      "total": 2873,
+      "traps": "895"
+    },
+    "0.65+": {
+      "total": 217,
+      "traps": "57"
+    }
+  },
+  "performance_log": [],
+  "config": {
+    "trap_threshold": 0.55,
+    "high_trap_threshold": 0.7,
+    "min_training_samples": 80,
+    "retrain_every_n": 20,
+    "correction_confidence": 0.6,
+    "feature_count": 35,
+    "model_path": "models/trap_detector/",
+    "state_path": "data/engine_state/trap_detector_state.json"
+  },
+  "last_saved": "2026-04-23T20:00:00.702824"
+}
